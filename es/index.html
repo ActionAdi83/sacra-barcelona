@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://sacrabarcelona.com/og.png" />
 <meta name="geo.region" content="ES-CT" />
 <meta name="geo.placename" content="Barcelona" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DaySpa", "@id": "https://sacrabarcelona.com/#business", "name": "Sacra Barcelona", "url": "https://sacrabarcelona.com/es/", "image": "https://sacrabarcelona.com/og.png", "description": "Yoni steam (vaporización vaginal con hierbas) y masaje terapéutico en el Barrio Gótico de Barcelona, junto a Milk Bar & Bistro. Sesiones privadas, 60 €/hora. Reserva por WhatsApp.", "telephone": "+34656368444", "priceRange": "€60", "currenciesAccepted": "EUR", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalonia", "addressCountry": "ES"}, "areaServed": {"@type": "City", "name": "Barcelona"}, "sameAs": ["https://www.instagram.com/sacrabarcelona/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "20:00"}], "makesOffer": [{"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Yoni Steam", "description": "Ritual de yoni steam (vaporización vaginal) con hierbas para la relajación, el bienestar menstrual y el autocuidado femenino. Sesión privada de 60 minutos."}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Masaje terapéutico", "description": "Masaje terapéutico adaptado a ti: relajación profunda, alivio del estrés y trabajo específico en espalda, cuello y hombros.", "hoursAvailable": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:00", "closes": "18:00"}}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DaySpa", "@id": "https://sacrabarcelona.com/#business", "name": "Sacra Barcelona", "url": "https://sacrabarcelona.com/es/", "image": "https://sacrabarcelona.com/og.png", "description": "Yoni steam (vaporización vaginal con hierbas) y masaje terapéutico en el Barrio Gótico de Barcelona, junto a Milk Bar & Bistro. Sesiones privadas, 60 €/hora. Reserva por WhatsApp.", "telephone": "+34656368444", "priceRange": "€60", "currenciesAccepted": "EUR", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalonia", "addressCountry": "ES"}, "areaServed": {"@type": "City", "name": "Barcelona"}, "sameAs": ["https://www.instagram.com/sacrabarcelona/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "16:00", "closes": "20:00"}], "makesOffer": [{"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Yoni Steam", "description": "Ritual de yoni steam (vaporización vaginal) con hierbas para la relajación, el bienestar menstrual y el autocuidado femenino. Sesión privada de 60 minutos."}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Masaje terapéutico", "description": "Masaje terapéutico adaptado a ti: relajación profunda, alivio del estrés y trabajo específico en espalda, cuello y hombros."}}]}</script>
 <!--/SEO-->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -276,6 +276,8 @@
   .week{display:grid;grid-template-columns:repeat(7,1fr);gap:.4rem}
   .day{text-align:center;padding:.8rem .2rem;border-radius:14px;background:var(--sand);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);transition:.3s}
   .day b{display:block;font-family:var(--serif);text-transform:none;letter-spacing:0;font-size:1.05rem;font-weight:500;color:var(--ink);margin-top:.15rem}
+  .day b.split{font-size:.92rem;line-height:1.25}
+  .hours-note{margin-top:1rem;font-size:.82rem;color:var(--muted)}
   .day.off{opacity:.38}
   .day.off b{font-size:.85rem}
   .day.today{outline:1.5px solid var(--clay);outline-offset:-1.5px;background:#F6E7DD}
@@ -379,6 +381,8 @@
     .week{gap:.25rem}
     .day{padding:.6rem 0;font-size:.6rem;border-radius:10px}
     .day b{font-size:.82rem}
+    .day.off b{font-size:.66rem}
+    .day b.split{font-size:.74rem}
     .stats b{font-size:2.1rem}
     .foot-grid{grid-template-columns:1fr}
     .scroll-cue{display:none}
@@ -567,7 +571,7 @@
               <path d="M95 330 q -34 -10 -38 -40 q 30 6 38 40z"/><path d="M102 280 q 32 -14 34 -46 q -30 8 -34 46z"/>
             </g>
           </svg>
-          <span class="svc-tag">Todos los días · 10:00 – 20:00</span>
+          <span class="svc-tag">Mar – dom · 10–14 y 16–20</span>
           <span class="svc-num">01</span>
         </div>
         <div class="svc-body">
@@ -581,7 +585,7 @@
           </ul>
           <div class="price"><b>60 €</b><span>/ sesión de 60 min</span></div>
           <div class="svc-foot">
-            <div class="svc-hours"><b>Todos los días</b>10:00 – 20:00</div>
+            <div class="svc-hours"><b>Martes – domingo</b>10:00–14:00 · 16:00–20:00</div>
             <a class="btn btn-solid" href="https://wa.me/34656368444?text=Hola!%20Me%20gustar%C3%ADa%20reservar%20una%20sesi%C3%B3n%20de%20Yoni%20Steam." target="_blank" rel="noopener">Reservar yoni steam <span class="arrow">→</span></a>
           </div>
         </div>
@@ -618,7 +622,7 @@
               <path d="M556 210 c 5 7 7 11 7 14 a7 7 0 0 1 -14 0 c0 -3 2 -7 7 -14z"/>
             </g>
           </svg>
-          <span class="svc-tag">Sáb y dom · 10:00 – 18:00</span>
+          <span class="svc-tag">Mar – dom · 10–14 y 16–20</span>
           <span class="svc-num">02</span>
         </div>
         <div class="svc-body">
@@ -632,8 +636,8 @@
           </ul>
           <div class="price"><b>60 €</b><span>/ sesión de 60 min</span></div>
           <div class="svc-foot">
-            <div class="svc-hours"><b>Solo fines de semana</b>Sábado y domingo, 10:00 – 18:00</div>
-            <a class="btn btn-solid" href="https://wa.me/34656368444?text=Hola!%20Me%20gustar%C3%ADa%20reservar%20un%20masaje%20terap%C3%A9utico%20este%20fin%20de%20semana." target="_blank" rel="noopener">Reservar masaje <span class="arrow">→</span></a>
+            <div class="svc-hours"><b>Martes – domingo</b>10:00–14:00 · 16:00–20:00</div>
+            <a class="btn btn-solid" href="https://wa.me/34656368444?text=Hola!%20Me%20gustar%C3%ADa%20reservar%20un%20masaje%20terap%C3%A9utico." target="_blank" rel="noopener">Reservar masaje <span class="arrow">→</span></a>
           </div>
         </div>
       </article>
@@ -703,13 +707,9 @@
         <h3>Horario</h3>
 
         <div class="hours-block">
-          <h5>Yoni Steam <span class="status" id="stSteam"><span class="dot"></span>—</span></h5>
-          <div class="week" id="weekSteam"></div>
-        </div>
-
-        <div class="hours-block">
-          <h5>Masaje terapéutico <span class="status" id="stMassage"><span class="dot"></span>—</span></h5>
-          <div class="week" id="weekMassage"></div>
+          <h5>Yoni Steam y masaje <span class="status" id="stAll"><span class="dot"></span>—</span></h5>
+          <div class="week" id="weekAll"></div>
+          <p class="hours-note">Pausa de mediodía 14:00 – 16:00 · Lunes cerrado</p>
         </div>
 
         <div class="contact-list">
@@ -765,8 +765,8 @@
         <p>El yoni steam no se recomienda durante el embarazo, la menstruación, si llevas DIU (consúltanos antes) ni con infecciones activas. Si tienes alguna condición médica, consulta a tu médico — y avísanos siempre antes de la sesión.</p>
       </details>
       <details>
-        <summary>¿Cuándo puedo reservar un masaje?<span class="pm"></span></summary>
-        <p>El masaje terapéutico está disponible los sábados y domingos, de 10:00 a 18:00. Las sesiones de yoni steam, todos los días de 10:00 a 20:00.</p>
+        <summary>¿Cuál es vuestro horario?<span class="pm"></span></summary>
+        <p>Abrimos de martes a domingo, de 10:00 a 14:00 y de 16:00 a 20:00, tanto para Yoni Steam como para masaje terapéutico. Los lunes cerramos.</p>
       </details>
       <details>
         <summary>¿Cuánto cuesta una sesión?<span class="pm"></span></summary>
@@ -830,7 +830,7 @@
       </div>
       <div>
         <h6>Horario</h6>
-        <ul><li>Yoni Steam — cada día<br/>10:00 – 20:00</li><li style="margin-top:.8rem">Masaje — sáb. y dom.<br/>10:00 – 18:00</li><li style="margin-top:.8rem">60 € / hora</li></ul>
+        <ul><li>Martes – domingo<br/>10:00 – 14:00<br/>16:00 – 20:00</li><li style="margin-top:.8rem">Lunes — cerrado</li><li style="margin-top:.8rem">60 € / hora</li></ul>
       </div>
       <div>
         <h6>Contacto</h6>
@@ -870,11 +870,8 @@
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
   // Hours (Barcelona time)
-  const T = {days:['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'],closed:'Cerrado',openNow:'Abierto ahora',closedNow:'Cerrado ahora',both:'Abierto · steam y masaje hasta las ',steam:'Abierto · yoni steam hasta las ',opensToday:'Abre hoy a las ',opensTomorrow:'Cerrado · abre mañana a las '};
-  const SCHEDULE = {
-    steam:   {days:[0,1,2,3,4,5,6], open:10, close:20},
-    massage: {days:[0,6],           open:10, close:18}
-  };
+  const T = {days:['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'],longDays:['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],closed:'Cerrado',openNow:'Abierto ahora',closedNow:'Cerrado ahora',openUntil:'Abierto · hasta las ',reopens:'Pausa de mediodía · volvemos a las ',opensToday:'Abre hoy a las ',opensTomorrow:'Cerrado · abre mañana a las ',opensOn:'Cerrado · abre el ',at:' a las '};
+  const SCHEDULE = {days:[0,2,3,4,5,6], slots:[[10,14],[16,20]]};   // closed Monday (1)
   const madrid = () => {
     const p = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
     const get = t => p.find(x => x.type === t).value;
@@ -882,36 +879,33 @@
     return {day:wd, h:(+get('hour')) % 24 + (+get('minute'))/60};
   };
   const now = madrid();
-  const isOpen = s => s.days.includes(now.day) && now.h >= s.open && now.h < s.close;
   const pad = n => String(n).padStart(2,'0') + ':00';
+  const openToday = SCHEDULE.days.includes(now.day);
+  const current = openToday ? SCHEDULE.slots.find(([a,b]) => now.h >= a && now.h < b) : null;
+  const laterToday = openToday ? SCHEDULE.slots.find(([a]) => now.h < a) : null;
 
-  const order = [1,2,3,4,5,6,0], names = T.days;
-  const buildWeek = (id, s) => {
-    document.getElementById(id).innerHTML = order.map(d => {
-      const on = s.days.includes(d);
-      return `<div class="day ${on?'':'off'} ${d===now.day?'today':''}">${names[d]}<b>${on ? s.open+'–'+s.close : T.closed}</b></div>`;
-    }).join('');
-  };
-  buildWeek('weekSteam', SCHEDULE.steam);
-  buildWeek('weekMassage', SCHEDULE.massage);
+  const order = [1,2,3,4,5,6,0];
+  document.getElementById('weekAll').innerHTML = order.map(d => {
+    const on = SCHEDULE.days.includes(d);
+    const hrs = SCHEDULE.slots.map(([a,b]) => a + '–' + b).join('<br>');
+    return `<div class="day ${on?'':'off'} ${d===now.day?'today':''}">${T.days[d]}<b class="${on?'split':''}">${on ? hrs : T.closed}</b></div>`;
+  }).join('');
 
-  const setStatus = (id, s) => {
-    const el = document.getElementById(id), open = isOpen(s);
-    el.classList.toggle('on', open);
-    el.innerHTML = `<span class="dot ${open?'on':''}"></span>${open ? T.openNow : T.closedNow}`;
-  };
-  setStatus('stSteam', SCHEDULE.steam);
-  setStatus('stMassage', SCHEDULE.massage);
+  const st = document.getElementById('stAll');
+  st.classList.toggle('on', !!current);
+  st.innerHTML = `<span class="dot ${current?'on':''}"></span>${current ? T.openNow : T.closedNow}`;
 
   // Hero status line
   const hd = document.getElementById('heroDot'), hs = document.getElementById('heroStatus');
-  if (isOpen(SCHEDULE.steam)) {
+  const first = SCHEDULE.slots[0][0];
+  if (current) {
     hd.classList.add('on');
-    hs.textContent = isOpen(SCHEDULE.massage)
-      ? T.both + pad(SCHEDULE.massage.close)
-      : T.steam + pad(SCHEDULE.steam.close);
+    hs.textContent = T.openUntil + pad(current[1]);
+  } else if (laterToday) {
+    hs.textContent = (now.h >= first ? T.reopens : T.opensToday) + pad(laterToday[0]);
   } else {
-    hs.textContent = now.h < SCHEDULE.steam.open ? T.opensToday + pad(SCHEDULE.steam.open) : T.opensTomorrow + pad(SCHEDULE.steam.open);
+    let k = 1; while (!SCHEDULE.days.includes((now.day + k) % 7)) k++;
+    hs.textContent = k === 1 ? T.opensTomorrow + pad(first) : T.opensOn + T.longDays[(now.day + k) % 7] + T.at + pad(first);
   }
 
   document.getElementById('yr').textContent = new Date().getFullYear();

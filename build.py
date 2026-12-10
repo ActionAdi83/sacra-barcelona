@@ -52,8 +52,8 @@ META = {
 }
 
 JS_T = {
-    "es": "  const T = {days:['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'],closed:'Cerrado',openNow:'Abierto ahora',closedNow:'Cerrado ahora',both:'Abierto · steam y masaje hasta las ',steam:'Abierto · yoni steam hasta las ',opensToday:'Abre hoy a las ',opensTomorrow:'Cerrado · abre mañana a las '};",
-    "ca": "  const T = {days:['Dg','Dl','Dt','Dc','Dj','Dv','Ds'],closed:'Tancat',openNow:'Obert ara',closedNow:'Tancat ara',both:'Obert · steam i massatge fins a les ',steam:'Obert · yoni steam fins a les ',opensToday:'Obre avui a les ',opensTomorrow:'Tancat · obre demà a les '};",
+    "es": "  const T = {days:['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'],longDays:['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],closed:'Cerrado',openNow:'Abierto ahora',closedNow:'Cerrado ahora',openUntil:'Abierto · hasta las ',reopens:'Pausa de mediodía · volvemos a las ',opensToday:'Abre hoy a las ',opensTomorrow:'Cerrado · abre mañana a las ',opensOn:'Cerrado · abre el ',at:' a las '};",
+    "ca": "  const T = {days:['Dg','Dl','Dt','Dc','Dj','Dv','Ds'],longDays:['diumenge','dilluns','dimarts','dimecres','dijous','divendres','dissabte'],closed:'Tancat',openNow:'Obert ara',closedNow:'Tancat ara',openUntil:'Obert · fins a les ',reopens:'Pausa de migdia · tornem a les ',opensToday:'Obre avui a les ',opensTomorrow:'Tancat · obre demà a les ',opensOn:'Tancat · obre el ',at:' a les '};",
 }
 
 # (English, Spanish, Catalan). Applied longest-first, only inside <body>.
@@ -65,9 +65,9 @@ STRINGS = [
     ("Hi!%20I%27d%20like%20to%20book%20a%20Yoni%20Steam%20session.",
      "Hola!%20Me%20gustar%C3%ADa%20reservar%20una%20sesi%C3%B3n%20de%20Yoni%20Steam.",
      "Hola!%20Voldria%20reservar%20una%20sessi%C3%B3%20de%20Yoni%20Steam."),
-    ("Hi!%20I%27d%20like%20to%20book%20a%20Therapeutic%20Massage%20this%20weekend.",
-     "Hola!%20Me%20gustar%C3%ADa%20reservar%20un%20masaje%20terap%C3%A9utico%20este%20fin%20de%20semana.",
-     "Hola!%20Voldria%20reservar%20un%20massatge%20terap%C3%A8utic%20aquest%20cap%20de%20setmana."),
+    ("Hi!%20I%27d%20like%20to%20book%20a%20Therapeutic%20Massage.",
+     "Hola!%20Me%20gustar%C3%ADa%20reservar%20un%20masaje%20terap%C3%A9utico.",
+     "Hola!%20Voldria%20reservar%20un%20massatge%20terap%C3%A8utic."),
     # --- nav
     ('<a href="#about">About</a>', '<a href="#about">Filosofía</a>', '<a href="#about">Filosofia</a>'),
     ("The Journey", "La experiencia", "L'experiència"),
@@ -118,7 +118,7 @@ STRINGS = [
     ("Each session is private and tailored to you. Not sure where to begin? Send us a message and we'll help you choose.",
      "Cada sesión es privada y adaptada a ti. ¿No sabes por dónde empezar? Escríbenos y te ayudamos a elegir.",
      "Cada sessió és privada i adaptada a tu. No saps per on començar? Escriu-nos i t'ajudarem a triar."),
-    ("Daily · 10:00 – 20:00", "Todos los días · 10:00 – 20:00", "Cada dia · 10:00 – 20:00"),
+    ("Tue – Sun · 10–14 &amp; 16–20", "Mar – dom · 10–14 y 16–20", "Dt – dg · 10–14 i 16–20"),
     ("A gentle, centuries-old ritual: you sit, fully clothed in a warm robe, above a bowl of steaming organic herbs. The warmth and plant essences soothe, relax and help you reconnect with your cycle and your centre.",
      "Un ritual suave y centenario: te sientas, cubierta con un albornoz cálido, sobre un recipiente de hierbas ecológicas humeantes. El calor y las esencias de las plantas calman, relajan y te ayudan a reconectar con tu ciclo y con tu centro.",
      "Un ritual suau i centenari: t'asseus, coberta amb un barnús càlid, sobre un recipient d'herbes ecològiques fumejants. La calor i les essències de les plantes calmen, relaxen i t'ajuden a reconnectar amb el teu cicle i amb el teu centre."),
@@ -127,9 +127,11 @@ STRINGS = [
     ("Deeply calming for body and nervous system", "Profundamente calmante para el cuerpo y el sistema nervioso", "Profundament calmant per al cos i el sistema nerviós"),
     ("Private, warm and cosy steaming seat", "Asiento de vapor privado, cálido y acogedor", "Seient de vapor privat, càlid i acollidor"),
     ("/ 60 min session", "/ sesión de 60 min", "/ sessió de 60 min"),
-    ("<b>Every day</b>", "<b>Todos los días</b>", "<b>Cada dia</b>"),
+    ("Tuesday – Sunday", "Martes – domingo", "Dimarts – diumenge"),
+    ("Monday — closed", "Lunes — cerrado", "Dilluns — tancat"),
+    ("Midday break 14:00 – 16:00 · Closed on Mondays", "Pausa de mediodía 14:00 – 16:00 · Lunes cerrado", "Pausa de migdia 14:00 – 16:00 · Dilluns tancat"),
+    ("Yoni Steam &amp; Massage <span", "Yoni Steam y masaje <span", "Yoni Steam i massatge <span"),
     ("Book steam", "Reservar yoni steam", "Reservar yoni steam"),
-    ("Sat &amp; Sun · 10:00 – 18:00", "Sáb y dom · 10:00 – 18:00", "Ds. i dg. · 10:00 – 18:00"),
     ("Therapeutic <em>Wellness Massage</em> &amp; Therapy", "Masaje <em>terapéutico</em> y bienestar", "Massatge <em>terapèutic</em> i benestar"),
     ("Intuitive, therapeutic bodywork that combines techniques to melt tension, ease pain and restore flow. Every session begins with a short conversation, so the pressure and focus are shaped around you.",
      "Trabajo corporal intuitivo y terapéutico que combina técnicas para disolver tensiones, aliviar el dolor y devolver la fluidez al cuerpo. Cada sesión empieza con una breve conversación, para adaptar la presión y las zonas a trabajar a lo que necesitas.",
@@ -138,7 +140,6 @@ STRINGS = [
     ("Targeted work on back, neck &amp; shoulders", "Trabajo específico en espalda, cuello y hombros", "Treball específic a l'esquena, el coll i les espatlles"),
     ("Warm natural oils, calm music, soft light", "Aceites naturales templados, música suave, luz tenue", "Olis naturals tebis, música suau, llum tènue"),
     ("Holistic approach — body, breath &amp; mind", "Enfoque holístico — cuerpo, respiración y mente", "Enfocament holístic — cos, respiració i ment"),
-    ("<b>Weekends only</b>Saturday &amp; Sunday, 10:00 – 18:00", "<b>Solo fines de semana</b>Sábado y domingo, 10:00 – 18:00", "<b>Només caps de setmana</b>Dissabte i diumenge, 10:00 – 18:00"),
     ("Book massage", "Reservar masaje", "Reservar massatge"),
     # --- journey
     ("What to expect <em>from arrival</em> to afterglow", "Qué esperar, <em>desde la llegada</em> hasta el después", "Què esperar, <em>des de l'arribada</em> fins al després"),
@@ -185,10 +186,10 @@ STRINGS = [
     ("Yoni steam isn't recommended during pregnancy, menstruation, with an IUD (please ask us first), or with active infections. If you have any medical condition, please consult your doctor — and always let us know before your session.",
      "El yoni steam no se recomienda durante el embarazo, la menstruación, si llevas DIU (consúltanos antes) ni con infecciones activas. Si tienes alguna condición médica, consulta a tu médico — y avísanos siempre antes de la sesión.",
      "El yoni steam no es recomana durant l'embaràs, la menstruació, si portes DIU (consulta'ns abans) ni amb infeccions actives. Si tens alguna condició mèdica, consulta el teu metge — i avisa'ns sempre abans de la sessió."),
-    ("When can I book a massage?", "¿Cuándo puedo reservar un masaje?", "Quan puc reservar un massatge?"),
-    ("Therapeutic massage is available on Saturdays and Sundays, 10:00 – 18:00. Yoni steam sessions are available every day, 10:00 – 20:00.",
-     "El masaje terapéutico está disponible los sábados y domingos, de 10:00 a 18:00. Las sesiones de yoni steam, todos los días de 10:00 a 20:00.",
-     "El massatge terapèutic està disponible els dissabtes i diumenges, de 10:00 a 18:00. Les sessions de yoni steam, cada dia de 10:00 a 20:00."),
+    ("When are you open?", "¿Cuál es vuestro horario?", "Quin és el vostre horari?"),
+    ("We're open Tuesday to Sunday, 10:00 – 14:00 and 16:00 – 20:00, for both Yoni Steam and Therapeutic Massage. We're closed on Mondays.",
+     "Abrimos de martes a domingo, de 10:00 a 14:00 y de 16:00 a 20:00, tanto para Yoni Steam como para masaje terapéutico. Los lunes cerramos.",
+     "Obrim de dimarts a diumenge, de 10:00 a 14:00 i de 16:00 a 20:00, tant per al Yoni Steam com per al massatge terapèutic. Els dilluns tanquem."),
     ("How much does a session cost?", "¿Cuánto cuesta una sesión?", "Quant costa una sessió?"),
     ("Both Yoni Steam and Therapeutic Massage are €60 per hour.", "Tanto el Yoni Steam como el masaje terapéutico cuestan 60 € la hora.", "Tant el Yoni Steam com el massatge terapèutic costen 60 € l'hora."),
     ("How do I book?", "¿Cómo reservo?", "Com puc reservar?"),
@@ -209,8 +210,6 @@ STRINGS = [
      "Rituales de yoni steam y masaje terapéutico en el corazón de Barcelona.",
      "Rituals de yoni steam i massatge terapèutic al cor de Barcelona."),
     ("<h6>Hours</h6>", "<h6>Horario</h6>", "<h6>Horari</h6>"),
-    ("Yoni Steam — daily", "Yoni Steam — cada día", "Yoni Steam — cada dia"),
-    ("Massage — Sat &amp; Sun", "Masaje — sáb. y dom.", "Massatge — ds. i dg."),
     ("€60 / hour", "60 € / hora", "60 € / hora"),
     ("<h6>Contact</h6>", "<h6>Contacto</h6>", "<h6>Contacte</h6>"),
     ("Next to Milk Bar &amp; Bistro,<br/>Barcelona", "Al lado de Milk Bar &amp; Bistro,<br/>Barcelona", "Al costat del Milk Bar &amp; Bistro,<br/>Barcelona"),
@@ -283,20 +282,17 @@ def seo_block(lang):
         },
         "areaServed": {"@type": "City", "name": "Barcelona"},
         "sameAs": [IG],
-        "openingHoursSpecification": [{
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "10:00",
-            "closes": "20:00",
-        }],
+        "openingHoursSpecification": [
+            {"@type": "OpeningHoursSpecification",
+             "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+             "opens": o, "closes": c}
+            for o, c in (("10:00", "14:00"), ("16:00", "20:00"))
+        ],
         "makesOffer": [
             {"@type": "Offer", "price": "60", "priceCurrency": "EUR",
              "itemOffered": {"@type": "Service", "name": "Yoni Steam", "description": m["steam"]}},
             {"@type": "Offer", "price": "60", "priceCurrency": "EUR",
-             "itemOffered": {"@type": "Service", "name": m["massage_name"], "description": m["massage"],
-                             "hoursAvailable": {"@type": "OpeningHoursSpecification",
-                                                "dayOfWeek": ["Saturday", "Sunday"],
-                                                "opens": "10:00", "closes": "18:00"}}},
+             "itemOffered": {"@type": "Service", "name": m["massage_name"], "description": m["massage"]}},
         ],
     }
     lines.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
