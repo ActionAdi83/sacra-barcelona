@@ -19,7 +19,7 @@ from pathlib import Path
 BASE = "https://actionadi83.github.io/sacra-barcelona/"
 ROOT = Path(__file__).parent
 IG = "https://www.instagram.com/sacrabarcelona/"
-PHONE = "+40727208103"
+PHONE = "+34656368444"
 
 LANGS = {
     "en": {"dir": "", "label": "EN", "locale": "en_GB"},
@@ -202,7 +202,7 @@ STRINGS = [
     ("Message us on WhatsApp, choose your ritual and we'll prepare everything for your arrival.",
      "Escríbenos por WhatsApp, elige tu ritual y lo prepararemos todo para tu llegada.",
      "Escriu-nos per WhatsApp, tria el teu ritual i ho prepararem tot per a la teva arribada."),
-    ("Call +40 727 208 103", "Llamar al +40 727 208 103", "Trucar al +40 727 208 103"),
+    ("Call +34 656 368 444", "Llamar al +34 656 368 444", "Trucar al +34 656 368 444"),
     ("Follow @sacrabarcelona on Instagram", "Sigue a @sacrabarcelona en Instagram", "Segueix @sacrabarcelona a Instagram"),
     # --- footer
     ("Yoni steam rituals &amp; therapeutic wellness massage in the heart of Barcelona.",
