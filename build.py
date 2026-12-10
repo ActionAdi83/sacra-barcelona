@@ -33,21 +33,24 @@ META = {
         "desc": "Yoni steam (herbal V-steam) and therapeutic wellness massage in Barcelona's Gothic Quarter, next to Milk Bar & Bistro. Private sessions, €60/hour. Book on WhatsApp.",
         "steam": "Herbal yoni steam ritual for relaxation, menstrual comfort and feminine self-care. Private 60-minute session.",
         "massage": "Therapeutic wellness massage tailored to you: deep relaxation, stress release and targeted work on back, neck and shoulders.",
-        "massage_name": "Therapeutic Wellness Massage",
+        "massage_name": "Body Massage & Therapies",
+        "steam_name": "Yoni Steam & Body Care",
     },
     "es": {
         "title": "Yoni Steam y Masajes en Barcelona | Sacra Barcelona · Barrio Gótico",
         "desc": "Yoni steam (vaporización vaginal con hierbas) y masaje terapéutico en el Barrio Gótico de Barcelona, junto a Milk Bar & Bistro. Sesiones privadas, 60 €/hora. Reserva por WhatsApp.",
         "steam": "Ritual de yoni steam (vaporización vaginal) con hierbas para la relajación, el bienestar menstrual y el autocuidado femenino. Sesión privada de 60 minutos.",
         "massage": "Masaje terapéutico adaptado a ti: relajación profunda, alivio del estrés y trabajo específico en espalda, cuello y hombros.",
-        "massage_name": "Masaje terapéutico",
+        "massage_name": "Masaje corporal y terapias",
+        "steam_name": "Yoni Steam y cuidado corporal",
     },
     "ca": {
         "title": "Yoni Steam i Massatges a Barcelona | Sacra Barcelona · Barri Gòtic",
         "desc": "Yoni steam (vaporització vaginal amb herbes) i massatge terapèutic al Barri Gòtic de Barcelona, al costat del Milk Bar & Bistro. Sessions privades, 60 €/hora. Reserva per WhatsApp.",
         "steam": "Ritual de yoni steam (vaporització vaginal) amb herbes per a la relaxació, el benestar menstrual i l'autocura femenina. Sessió privada de 60 minuts.",
         "massage": "Massatge terapèutic adaptat a tu: relaxació profunda, alliberament de l'estrès i treball específic a l'esquena, el coll i les espatlles.",
-        "massage_name": "Massatge terapèutic",
+        "massage_name": "Massatge corporal i teràpies",
+        "steam_name": "Yoni Steam i cura corporal",
     },
 }
 
@@ -132,10 +135,13 @@ STRINGS = [
     ("Midday break 14:00 – 16:00 · Closed on Mondays", "Pausa de mediodía 14:00 – 16:00 · Lunes cerrado", "Pausa de migdia 14:00 – 16:00 · Dilluns tancat"),
     ("Yoni Steam &amp; Massage <span", "Yoni Steam y masaje <span", "Yoni Steam i massatge <span"),
     ("Book steam", "Reservar yoni steam", "Reservar yoni steam"),
-    ("Therapeutic <em>Wellness Massage</em> &amp; Therapy", "Masaje <em>terapéutico</em> y bienestar", "Massatge <em>terapèutic</em> i benestar"),
-    ("Intuitive, therapeutic bodywork that combines techniques to melt tension, ease pain and restore flow. Every session begins with a short conversation, so the pressure and focus are shaped around you.",
-     "Trabajo corporal intuitivo y terapéutico que combina técnicas para disolver tensiones, aliviar el dolor y devolver la fluidez al cuerpo. Cada sesión empieza con una breve conversación, para adaptar la presión y las zonas a trabajar a lo que necesitas.",
-     "Treball corporal intuïtiu i terapèutic que combina tècniques per dissoldre tensions, alleujar el dolor i retornar la fluïdesa al cos. Cada sessió comença amb una breu conversa, per adaptar la pressió i les zones a treballar al que necessites."),
+    ("Yoni Steam <em>&amp; Body Care</em>", "Yoni Steam <em>y cuidado corporal</em>", "Yoni Steam <em>i cura corporal</em>"),
+    ("Body Massage <em>&amp; Therapies</em>", "Masaje corporal <em>y terapias</em>", "Massatge corporal <em>i teràpies</em>"),
+    ("Yoni Steam &amp; Body Care", "Yoni Steam y cuidado corporal", "Yoni Steam i cura corporal"),
+    ("Body Massage &amp; Therapies", "Masaje corporal y terapias", "Massatge corporal i teràpies"),
+    ("Therapeutic body massage and holistic therapies, shaped around what your body needs. We combine techniques to melt tension, ease pain and restore flow — every session begins with a short conversation, so the pressure and focus are right for you.",
+     "Masaje corporal terapéutico y terapias holísticas, adaptados a lo que tu cuerpo necesita. Combinamos técnicas para disolver tensiones, aliviar el dolor y devolver la fluidez — cada sesión empieza con una breve conversación, para que la presión y las zonas a trabajar sean las adecuadas para ti.",
+     "Massatge corporal terapèutic i teràpies holístiques, adaptats al que el teu cos necessita. Combinem tècniques per dissoldre tensions, alleujar el dolor i retornar la fluïdesa — cada sessió comença amb una breu conversa, perquè la pressió i les zones a treballar siguin les adequades per a tu."),
     ("Deep relaxation &amp; stress release", "Relajación profunda y alivio del estrés", "Relaxació profunda i alliberament de l'estrès"),
     ("Targeted work on back, neck &amp; shoulders", "Trabajo específico en espalda, cuello y hombros", "Treball específic a l'esquena, el coll i les espatlles"),
     ("Warm natural oils, calm music, soft light", "Aceites naturales templados, música suave, luz tenue", "Olis naturals tebis, música suau, llum tènue"),
@@ -174,7 +180,9 @@ STRINGS = [
     # --- getting here
     ("Getting here", "Cómo llegar", "Com arribar-hi"),
     ("A few minutes from <em>everywhere</em>", "A pocos minutos de <em>todo</em>", "A pocs minuts de <em>tot</em>"),
-    ("Approximate walking times.", "Tiempos aproximados a pie.", "Temps aproximats a peu."),
+    ("Walking times from our door, calculated on real walking routes.", "Tiempos a pie desde nuestra puerta, calculados sobre rutas reales.", "Temps a peu des de la nostra porta, calculats sobre rutes reals."),
+    ("<h5>Bus</h5>", "<h5>Autobús</h5>", "<h5>Autobús</h5>"),
+    ("Lines may vary during the Via Laietana works.", "Las líneas pueden variar durante las obras de Via Laietana.", "Les línies poden variar durant les obres de la Via Laietana."),
     ("Metro &amp; train", "Metro y tren", "Metro i tren"),
     ("<h5>Nearby</h5>", "<h5>Muy cerca</h5>", "<h5>Molt a prop</h5>"),
     ("<small>train</small>", "<small>tren</small>", "<small>tren</small>"),
@@ -224,7 +232,6 @@ STRINGS = [
     ("Next to Milk Bar &amp; Bistro,<br/>Barcelona", "Al lado de Milk Bar &amp; Bistro,<br/>Barcelona", "Al costat del Milk Bar &amp; Bistro,<br/>Barcelona"),
     ("Follow us on Instagram ✦", "Síguenos en Instagram ✦", "Segueix-nos a Instagram ✦"),
     # --- generic words last (shorter strings are applied after longer ones anyway)
-    ("Therapeutic Massage", "Masaje terapéutico", "Massatge terapèutic"),
     ("Rituals", "Rituales", "Rituals"),
 ]
 
@@ -299,7 +306,7 @@ def seo_block(lang):
         ],
         "makesOffer": [
             {"@type": "Offer", "price": "60", "priceCurrency": "EUR",
-             "itemOffered": {"@type": "Service", "name": "Yoni Steam", "description": m["steam"]}},
+             "itemOffered": {"@type": "Service", "name": m["steam_name"], "description": m["steam"]}},
             {"@type": "Offer", "price": "60", "priceCurrency": "EUR",
              "itemOffered": {"@type": "Service", "name": m["massage_name"], "description": m["massage"]}},
         ],

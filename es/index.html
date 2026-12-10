@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://sacrabarcelona.com/og.png" />
 <meta name="geo.region" content="ES-CT" />
 <meta name="geo.placename" content="Barcelona" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DaySpa", "@id": "https://sacrabarcelona.com/#business", "name": "Sacra Barcelona", "url": "https://sacrabarcelona.com/es/", "image": "https://sacrabarcelona.com/og.png", "description": "Yoni steam (vaporización vaginal con hierbas) y masaje terapéutico en el Barrio Gótico de Barcelona, junto a Milk Bar & Bistro. Sesiones privadas, 60 €/hora. Reserva por WhatsApp.", "telephone": "+34656368444", "priceRange": "€60", "currenciesAccepted": "EUR", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalonia", "addressCountry": "ES"}, "areaServed": {"@type": "City", "name": "Barcelona"}, "sameAs": ["https://www.instagram.com/sacrabarcelona/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "16:00", "closes": "20:00"}], "makesOffer": [{"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Yoni Steam", "description": "Ritual de yoni steam (vaporización vaginal) con hierbas para la relajación, el bienestar menstrual y el autocuidado femenino. Sesión privada de 60 minutos."}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Masaje terapéutico", "description": "Masaje terapéutico adaptado a ti: relajación profunda, alivio del estrés y trabajo específico en espalda, cuello y hombros."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DaySpa", "@id": "https://sacrabarcelona.com/#business", "name": "Sacra Barcelona", "url": "https://sacrabarcelona.com/es/", "image": "https://sacrabarcelona.com/og.png", "description": "Yoni steam (vaporización vaginal con hierbas) y masaje terapéutico en el Barrio Gótico de Barcelona, junto a Milk Bar & Bistro. Sesiones privadas, 60 €/hora. Reserva por WhatsApp.", "telephone": "+34656368444", "priceRange": "€60", "currenciesAccepted": "EUR", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalonia", "addressCountry": "ES"}, "areaServed": {"@type": "City", "name": "Barcelona"}, "sameAs": ["https://www.instagram.com/sacrabarcelona/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "16:00", "closes": "20:00"}], "makesOffer": [{"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Yoni Steam y cuidado corporal", "description": "Ritual de yoni steam (vaporización vaginal) con hierbas para la relajación, el bienestar menstrual y el autocuidado femenino. Sesión privada de 60 minutos."}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Masaje corporal y terapias", "description": "Masaje terapéutico adaptado a ti: relajación profunda, alivio del estrés y trabajo específico en espalda, cuello y hombros."}}]}</script>
 <!--/SEO-->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -294,11 +294,13 @@
   .map-label strong{font-family:var(--serif);font-size:1.4rem;font-weight:400}
   .map-label span{font-size:.82rem;color:var(--muted);display:block}
 
-  .getting{margin-top:2rem;background:var(--linen);border-radius:var(--radius);padding:clamp(2rem,4vw,3.2rem);display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:start}
+  .getting{margin-top:2rem;background:var(--linen);border-radius:var(--radius);padding:clamp(2rem,4vw,3.2rem);display:grid;gap:2.4rem}
+  .getting-head{display:flex;justify-content:space-between;align-items:end;gap:1.5rem 3rem;flex-wrap:wrap}
+  .getting-head .note{max-width:22rem}
   .getting h3{font-size:clamp(2rem,3.4vw,2.8rem);margin-top:1rem}
   .getting h3 em{font-style:italic;color:var(--clay)}
-  .getting .note{color:var(--muted);font-size:.85rem;margin-top:1rem}
-  .transit{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem}
+  .getting .note{color:var(--muted);font-size:.85rem}
+  .transit{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4rem}
   .transit h5{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--clay);margin-bottom:.6rem}
   .transit ul{list-style:none}
   .transit li{display:flex;align-items:center;gap:.8rem;padding:.75rem 0;border-bottom:1px solid rgba(35,31,26,.08)}
@@ -310,6 +312,9 @@
   .tbadge.l3{background:#2E9A44}
   .tbadge.l4{background:#F2B705;color:#231F1A}
   .tbadge.tr{background:var(--olive)}
+  .tbadge.bus{background:#D52B1E;font-size:.52rem;letter-spacing:.04em}
+  .tname small.lines{display:block;margin:.15rem 0 0;font-size:.74rem;letter-spacing:.05em;color:var(--clay);font-weight:600}
+  .tnote{font-size:.74rem;color:var(--muted);margin-top:.6rem}
   .tdot{flex:0 0 32px;text-align:center;color:var(--clay);font-size:.8rem}
 
   /* faq */
@@ -388,7 +393,7 @@
     .hero-art{justify-self:center;max-width:380px}
     .badge{left:-20px}
     .svc-grid{grid-template-columns:1fr}
-    .getting{grid-template-columns:1fr;gap:2rem}
+    .transit{grid-template-columns:1fr 1fr}
     .steps{grid-template-columns:1fr 1fr}
     .step:nth-child(3){padding-left:0;border-left:0}
     .step{padding-bottom:2.4rem}
@@ -595,7 +600,7 @@
           <span class="svc-num">01</span>
         </div>
         <div class="svc-body">
-          <h3>Yoni <em>Steam</em></h3>
+          <h3>Yoni Steam <em>y cuidado corporal</em></h3>
           <p>Un ritual suave y centenario: te sientas, cubierta con un albornoz cálido, sobre un recipiente de hierbas ecológicas humeantes. El calor y las esencias de las plantas calman, relajan y te ayudan a reconectar con tu ciclo y con tu centro.</p>
           <ul>
             <li>Mezcla de hierbas personalizada según tus necesidades</li>
@@ -646,8 +651,8 @@
           <span class="svc-num">02</span>
         </div>
         <div class="svc-body">
-          <h3>Masaje <em>terapéutico</em> y bienestar</h3>
-          <p>Trabajo corporal intuitivo y terapéutico que combina técnicas para disolver tensiones, aliviar el dolor y devolver la fluidez al cuerpo. Cada sesión empieza con una breve conversación, para adaptar la presión y las zonas a trabajar a lo que necesitas.</p>
+          <h3>Masaje corporal <em>y terapias</em></h3>
+          <p>Masaje corporal terapéutico y terapias holísticas, adaptados a lo que tu cuerpo necesita. Combinamos técnicas para disolver tensiones, aliviar el dolor y devolver la fluidez — cada sesión empieza con una breve conversación, para que la presión y las zonas a trabajar sean las adecuadas para ti.</p>
           <ul>
             <li>Relajación profunda y alivio del estrés</li>
             <li>Trabajo específico en espalda, cuello y hombros</li>
@@ -763,28 +768,41 @@
     </div>
 
     <div class="getting reveal">
-      <div>
-        <span class="eyebrow">Cómo llegar</span>
-        <h3>A pocos minutos de <em>todo</em></h3>
-        <p class="note">Tiempos aproximados a pie.</p>
+      <div class="getting-head">
+        <div>
+          <span class="eyebrow">Cómo llegar</span>
+          <h3>A pocos minutos de <em>todo</em></h3>
+        </div>
+        <p class="note">Tiempos a pie desde nuestra puerta, calculados sobre rutas reales.</p>
       </div>
       <div class="transit">
         <div>
           <h5>Metro y tren</h5>
           <ul>
             <li><span class="tbadge l4">L4</span><span class="tname">Jaume I</span><span class="tmin">5 min</span></li>
+            <li><span class="tbadge l4">L4</span><span class="tname">Barceloneta</span><span class="tmin">8 min</span></li>
             <li><span class="tbadge l3">L3</span><span class="tname">Drassanes</span><span class="tmin">10 min</span></li>
-            <li><span class="tbadge l4">L4</span><span class="tname">Barceloneta</span><span class="tmin">10 min</span></li>
+            <li><span class="tbadge l3">L3</span><span class="tname">Liceu</span><span class="tmin">10 min</span></li>
             <li><span class="tbadge tr">R</span><span class="tname">Estació de França <small>tren</small></span><span class="tmin">10 min</span></li>
           </ul>
         </div>
         <div>
+          <h5>Autobús</h5>
+          <ul>
+            <li><span class="tbadge bus">BUS</span><span class="tname">Pg Colom – Via Laietana<small class="lines">120 · D20 · H14</small></span><span class="tmin">3 min</span></li>
+            <li><span class="tbadge bus">BUS</span><span class="tname">Via Laietana<small class="lines">V15 · 47 · 59 · 120</small></span><span class="tmin">3 min</span></li>
+            <li><span class="tbadge bus">BUS</span><span class="tname">Pla de Palau<small class="lines">V17 · V19 · D20</small></span><span class="tmin">6 min</span></li>
+          </ul>
+          <p class="tnote">Las líneas pueden variar durante las obras de Via Laietana.</p>
+        </div>
+        <div>
           <h5>Muy cerca</h5>
           <ul>
-            <li><span class="tdot">✦</span><span class="tname">Maremagnum &amp; Port Vell</span><span class="tmin">5 min</span></li>
-            <li><span class="tdot">✦</span><span class="tname">La Rambla</span><span class="tmin">5 min</span></li>
-            <li><span class="tdot">✦</span><span class="tname">Catedral de Barcelona</span><span class="tmin">10 min</span></li>
-            <li><span class="tdot">✦</span><span class="tname">Playa de la Barceloneta</span><span class="tmin">15 min</span></li>
+            <li><span class="tdot">✦</span><span class="tname">Catedral de Barcelona</span><span class="tmin">7 min</span></li>
+            <li><span class="tdot">✦</span><span class="tname">Plaça Reial</span><span class="tmin">7 min</span></li>
+            <li><span class="tdot">✦</span><span class="tname">La Rambla</span><span class="tmin">9 min</span></li>
+            <li><span class="tdot">✦</span><span class="tname">Maremagnum &amp; Port Vell</span><span class="tmin">12 min</span></li>
+            <li><span class="tdot">✦</span><span class="tname">Playa de la Barceloneta</span><span class="tmin">19 min</span></li>
           </ul>
         </div>
       </div>
@@ -874,7 +892,7 @@
       </div>
       <div>
         <h6>Rituales</h6>
-        <ul><li><a href="#services">Yoni Steam</a></li><li><a href="#services">Masaje terapéutico</a></li><li><a href="#journey">La experiencia</a></li></ul>
+        <ul><li><a href="#services">Yoni Steam y cuidado corporal</a></li><li><a href="#services">Masaje corporal y terapias</a></li><li><a href="#journey">La experiencia</a></li></ul>
       </div>
       <div>
         <h6>Horario</h6>
