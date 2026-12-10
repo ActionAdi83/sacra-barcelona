@@ -171,6 +171,15 @@ STRINGS = [
     ("&z=17&output=embed", "&z=17&hl=es&output=embed", "&z=17&hl=ca&output=embed"),
     ("<span>Next to Milk Bar &amp; Bistro · Barcelona</span>", "<span>Al lado de Milk Bar &amp; Bistro · Barcelona</span>", "<span>Al costat del Milk Bar &amp; Bistro · Barcelona</span>"),
     ("Directions <span", "Cómo llegar <span", "Com arribar-hi <span"),
+    # --- getting here
+    ("Getting here", "Cómo llegar", "Com arribar-hi"),
+    ("A few minutes from <em>everywhere</em>", "A pocos minutos de <em>todo</em>", "A pocs minuts de <em>tot</em>"),
+    ("Approximate walking times.", "Tiempos aproximados a pie.", "Temps aproximats a peu."),
+    ("Metro &amp; train", "Metro y tren", "Metro i tren"),
+    ("<h5>Nearby</h5>", "<h5>Muy cerca</h5>", "<h5>Molt a prop</h5>"),
+    ("<small>train</small>", "<small>tren</small>", "<small>tren</small>"),
+    ("Barcelona Cathedral", "Catedral de Barcelona", "Catedral de Barcelona"),
+    ("Barceloneta beach", "Playa de la Barceloneta", "Platja de la Barceloneta"),
     # --- faq
     ("Good to know", "Información útil", "Bo de saber"),
     ("Questions, <em>gently</em> answered", "Tus preguntas, <em>con calma</em>", "Les teves preguntes, <em>amb calma</em>"),

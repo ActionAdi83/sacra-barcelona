@@ -294,6 +294,24 @@
   .map-label strong{font-family:var(--serif);font-size:1.4rem;font-weight:400}
   .map-label span{font-size:.82rem;color:var(--muted);display:block}
 
+  .getting{margin-top:2rem;background:var(--linen);border-radius:var(--radius);padding:clamp(2rem,4vw,3.2rem);display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:start}
+  .getting h3{font-size:clamp(2rem,3.4vw,2.8rem);margin-top:1rem}
+  .getting h3 em{font-style:italic;color:var(--clay)}
+  .getting .note{color:var(--muted);font-size:.85rem;margin-top:1rem}
+  .transit{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem}
+  .transit h5{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--clay);margin-bottom:.6rem}
+  .transit ul{list-style:none}
+  .transit li{display:flex;align-items:center;gap:.8rem;padding:.75rem 0;border-bottom:1px solid rgba(35,31,26,.08)}
+  .transit li:last-child{border-bottom:0}
+  .tname{flex:1;font-size:.98rem}
+  .tname small{color:var(--muted);font-size:.75rem;margin-left:.2rem}
+  .tmin{font-family:var(--serif);font-size:1.3rem;white-space:nowrap}
+  .tbadge{flex:0 0 32px;height:22px;border-radius:6px;display:grid;place-items:center;font-size:.68rem;font-weight:700;color:#fff}
+  .tbadge.l3{background:#2E9A44}
+  .tbadge.l4{background:#F2B705;color:#231F1A}
+  .tbadge.tr{background:var(--olive)}
+  .tdot{flex:0 0 32px;text-align:center;color:var(--clay);font-size:.8rem}
+
   /* faq */
   .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:5rem}
   details{border-bottom:1px solid rgba(35,31,26,.14);padding:1.6rem 0}
@@ -370,6 +388,7 @@
     .hero-art{justify-self:center;max-width:380px}
     .badge{left:-20px}
     .svc-grid{grid-template-columns:1fr}
+    .getting{grid-template-columns:1fr;gap:2rem}
     .steps{grid-template-columns:1fr 1fr}
     .step:nth-child(3){padding-left:0;border-left:0}
     .step{padding-bottom:2.4rem}
@@ -377,6 +396,7 @@
   }
   @media (max-width:560px){
     .steps{grid-template-columns:1fr}
+    .transit{grid-template-columns:1fr;gap:1.6rem}
     .step + .step{padding-left:0;border-left:0;border-top:1px solid rgba(243,235,224,.18)}
     .week{gap:.25rem}
     .day{padding:.6rem 0;font-size:.6rem;border-radius:10px}
@@ -738,6 +758,34 @@
         <div class="map-label">
           <div><strong>Sacra Barcelona</strong><span>Al costat del Milk Bar &amp; Bistro · Barcelona</span></div>
           <a class="btn btn-solid" style="padding:.75rem 1.2rem;font-size:.7rem" href="https://www.google.com/maps/search/?api=1&query=Milk%20Bar%20%26%20Bistro%20Barcelona" target="_blank" rel="noopener">Com arribar-hi <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="getting reveal">
+      <div>
+        <span class="eyebrow">Com arribar-hi</span>
+        <h3>A pocs minuts de <em>tot</em></h3>
+        <p class="note">Temps aproximats a peu.</p>
+      </div>
+      <div class="transit">
+        <div>
+          <h5>Metro i tren</h5>
+          <ul>
+            <li><span class="tbadge l4">L4</span><span class="tname">Jaume I</span><span class="tmin">5 min</span></li>
+            <li><span class="tbadge l3">L3</span><span class="tname">Drassanes</span><span class="tmin">10 min</span></li>
+            <li><span class="tbadge l4">L4</span><span class="tname">Barceloneta</span><span class="tmin">10 min</span></li>
+            <li><span class="tbadge tr">R</span><span class="tname">Estació de França <small>tren</small></span><span class="tmin">10 min</span></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Molt a prop</h5>
+          <ul>
+            <li><span class="tdot">✦</span><span class="tname">Maremagnum &amp; Port Vell</span><span class="tmin">5 min</span></li>
+            <li><span class="tdot">✦</span><span class="tname">La Rambla</span><span class="tmin">5 min</span></li>
+            <li><span class="tdot">✦</span><span class="tname">Catedral de Barcelona</span><span class="tmin">10 min</span></li>
+            <li><span class="tdot">✦</span><span class="tname">Platja de la Barceloneta</span><span class="tmin">15 min</span></li>
+          </ul>
         </div>
       </div>
     </div>
