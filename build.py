@@ -29,24 +29,24 @@ LANGS = {
 
 META = {
     "en": {
-        "title": "Yoni Steam & Massage in Barcelona | Sacra Barcelona · Gothic Quarter",
-        "desc": "Yoni steam (herbal V-steam) and therapeutic wellness massage in Barcelona's Gothic Quarter, next to Milk Bar & Bistro. Private sessions, €60/hour. Book on WhatsApp.",
+        "title": "Therapeutic Massage & Herbal Yoni Steam in Barcelona | Sacra Barcelona",
+        "desc": "Therapeutic wellness massage and herbal yoni steam (V-steam) in Barcelona's Gothic Quarter, next to Milk Bar & Bistro. Private sessions, €60/hour. Book on WhatsApp.",
         "steam": "Herbal yoni steam ritual for relaxation, menstrual comfort and feminine self-care. Private 60-minute session.",
         "massage": "Therapeutic wellness massage tailored to you: deep relaxation, stress release and targeted work on back, neck and shoulders.",
         "massage_name": "Body Massage & Therapies",
         "steam_name": "Yoni Steam & Body Care",
     },
     "es": {
-        "title": "Yoni Steam y Masajes en Barcelona | Sacra Barcelona · Barrio Gótico",
-        "desc": "Yoni steam (vaporización vaginal con hierbas) y masaje terapéutico en el Barrio Gótico de Barcelona, junto a Milk Bar & Bistro. Sesiones privadas, 60 €/hora. Reserva por WhatsApp.",
+        "title": "Masaje terapéutico y Yoni Steam de hierbas en Barcelona | Sacra Barcelona",
+        "desc": "Masaje terapéutico y yoni steam (vaporización vaginal con hierbas) en el Barrio Gótico de Barcelona, junto a Milk Bar & Bistro. Sesiones privadas, 60 €/hora. Reserva por WhatsApp.",
         "steam": "Ritual de yoni steam (vaporización vaginal) con hierbas para la relajación, el bienestar menstrual y el autocuidado femenino. Sesión privada de 60 minutos.",
         "massage": "Masaje terapéutico adaptado a ti: relajación profunda, alivio del estrés y trabajo específico en espalda, cuello y hombros.",
         "massage_name": "Masaje corporal y terapias",
         "steam_name": "Yoni Steam y cuidado corporal",
     },
     "ca": {
-        "title": "Yoni Steam i Massatges a Barcelona | Sacra Barcelona · Barri Gòtic",
-        "desc": "Yoni steam (vaporització vaginal amb herbes) i massatge terapèutic al Barri Gòtic de Barcelona, al costat del Milk Bar & Bistro. Sessions privades, 60 €/hora. Reserva per WhatsApp.",
+        "title": "Massatge terapèutic i Yoni Steam d'herbes a Barcelona | Sacra Barcelona",
+        "desc": "Massatge terapèutic i yoni steam (vaporització vaginal amb herbes) al Barri Gòtic de Barcelona, al costat del Milk Bar & Bistro. Sessions privades, 60 €/hora. Reserva per WhatsApp.",
         "steam": "Ritual de yoni steam (vaporització vaginal) amb herbes per a la relaxació, el benestar menstrual i l'autocura femenina. Sessió privada de 60 minuts.",
         "massage": "Massatge terapèutic adaptat a tu: relaxació profunda, alliberament de l'estrès i treball específic a l'esquena, el coll i les espatlles.",
         "massage_name": "Massatge corporal i teràpies",
@@ -82,7 +82,7 @@ STRINGS = [
     ('aria-label="Sacra home"', 'aria-label="Sacra inicio"', 'aria-label="Sacra inici"'),
     ("Book on WhatsApp", "Reserva por WhatsApp", "Reserva per WhatsApp"),
     # --- hero
-    ("Yoni Steam &amp; Massage · Barcelona", "Yoni Steam y Masajes · Barcelona", "Yoni Steam i Massatges · Barcelona"),
+    ("Therapeutic Massage &amp; Herbal Steam · Barcelona", "Masaje terapéutico y vapor de hierbas · Barcelona", "Massatge terapèutic i vapor d'herbes · Barcelona"),
     ("<span>Return to</span>", "<span>Vuelve</span>", "<span>Torna</span>"),
     ("<em>your body,</em>", "<em>a tu cuerpo,</em>", "<em>al teu cos,</em>"),
     ("<span>gently.</span>", "<span>con calma.</span>", "<span>amb calma.</span>"),
@@ -92,7 +92,7 @@ STRINGS = [
     ("Reserve your ritual", "Reserva tu ritual", "Reserva el teu ritual"),
     ("Explore rituals", "Descubre los rituales", "Descobreix els rituals"),
     ("Checking today's hours…", "Consultando el horario…", "Consultant l'horari…"),
-    ("YONI STEAM · MASSAGE · THERAPY · ", "YONI STEAM · MASAJE · TERAPIA · ", "YONI STEAM · MASSATGE · TERÀPIA · "),
+    ("MASSAGE · THERAPY · HERBAL STEAM · ", "MASAJE · TERAPIA · VAPOR HERBAL · ", "MASSATGE · TERÀPIA · VAPOR HERBAL · "),
     ("Scroll<i>", "Desliza<i>", "Llisca<i>"),
     # --- marquee
     ("<span>Therapeutic massage</span>", "<span>Masaje terapéutico</span>", "<span>Massatge terapèutic</span>"),
@@ -133,7 +133,7 @@ STRINGS = [
     ("Tuesday – Sunday", "Martes – domingo", "Dimarts – diumenge"),
     ("Monday — closed", "Lunes — cerrado", "Dilluns — tancat"),
     ("Midday break 14:00 – 16:00 · Closed on Mondays", "Pausa de mediodía 14:00 – 16:00 · Lunes cerrado", "Pausa de migdia 14:00 – 16:00 · Dilluns tancat"),
-    ("Yoni Steam &amp; Massage <span", "Yoni Steam y masaje <span", "Yoni Steam i massatge <span"),
+    ("Massage &amp; Yoni Steam <span", "Masaje y Yoni Steam <span", "Massatge i Yoni Steam <span"),
     ("Book steam", "Reservar yoni steam", "Reservar yoni steam"),
     ("Yoni Steam <em>&amp; Body Care</em>", "Yoni Steam <em>y cuidado corporal</em>", "Yoni Steam <em>i cura corporal</em>"),
     ("Body Massage <em>&amp; Therapies</em>", "Masaje corporal <em>y terapias</em>", "Massatge corporal <em>i teràpies</em>"),
