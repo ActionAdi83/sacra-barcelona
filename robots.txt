@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://actionadi83.github.io/sacra-barcelona/sitemap.xml
+Sitemap: https://sacrabarcelona.com/sitemap.xml

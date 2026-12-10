@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://actionadi83.github.io/sacra-barcelona/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://actionadi83.github.io/sacra-barcelona/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://actionadi83.github.io/sacra-barcelona/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://actionadi83.github.io/sacra-barcelona/ca/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://actionadi83.github.io/sacra-barcelona/"/>
+    <loc>https://sacrabarcelona.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sacrabarcelona.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sacrabarcelona.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sacrabarcelona.com/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sacrabarcelona.com/"/>
   </url>
   <url>
-    <loc>https://actionadi83.github.io/sacra-barcelona/es/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://actionadi83.github.io/sacra-barcelona/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://actionadi83.github.io/sacra-barcelona/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://actionadi83.github.io/sacra-barcelona/ca/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://actionadi83.github.io/sacra-barcelona/"/>
+    <loc>https://sacrabarcelona.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sacrabarcelona.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sacrabarcelona.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sacrabarcelona.com/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sacrabarcelona.com/"/>
   </url>
   <url>
-    <loc>https://actionadi83.github.io/sacra-barcelona/ca/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://actionadi83.github.io/sacra-barcelona/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://actionadi83.github.io/sacra-barcelona/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://actionadi83.github.io/sacra-barcelona/ca/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://actionadi83.github.io/sacra-barcelona/"/>
+    <loc>https://sacrabarcelona.com/ca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sacrabarcelona.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sacrabarcelona.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sacrabarcelona.com/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sacrabarcelona.com/"/>
   </url>
 </urlset>

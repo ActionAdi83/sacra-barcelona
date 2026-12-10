@@ -16,7 +16,7 @@ import re
 import sys
 from pathlib import Path
 
-BASE = "https://actionadi83.github.io/sacra-barcelona/"
+BASE = "https://sacrabarcelona.com/"
 ROOT = Path(__file__).parent
 IG = "https://www.instagram.com/sacrabarcelona/"
 PHONE = "+34656368444"
