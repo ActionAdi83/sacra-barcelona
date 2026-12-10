@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sânziana — Yoni Steam & Therapeutic Massage · Barcelona</title>
+<meta name="description" content="Yoni steam rituals and therapeutic wellness massage in Barcelona's Gothic Quarter, next to Milk Bar & Bistro. Book by WhatsApp: +40 727 208 103." />
+<meta name="theme-color" content="#F3EBE0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23B5694A'/%3E%3Cpath d='M32 14c6 8 10 14 10 20a10 10 0 0 1-20 0c0-6 4-12 10-20z' fill='%23F3EBE0'/%3E%3C/svg%3E" />
+<style>
+  :root{
+    --sand:#F3EBE0;
+    --sand-2:#EADFCF;
+    --linen:#FBF7F1;
+    --clay:#B5694A;
+    --clay-deep:#8E4A31;
+    --blush:#E7C3B0;
+    --olive:#2E3529;
+    --olive-2:#46503D;
+    --sage:#A7AE94;
+    --ink:#231F1A;
+    --muted:#6F665B;
+    --serif:"Cormorant Garamond", Georgia, serif;
+    --sans:"Manrope", system-ui, -apple-system, Segoe UI, sans-serif;
+    --ease:cubic-bezier(.2,.7,.1,1);
+    --radius:28px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    background:var(--sand);
+    color:var(--ink);
+    font-weight:400;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* film grain */
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block}
+  .wrap{width:min(1240px,92vw);margin-inline:auto}
+  .eyebrow{
+    font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;font-weight:600;color:var(--clay);
+    display:inline-flex;align-items:center;gap:.8rem;
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+  h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.02;letter-spacing:-.01em}
+  h2{font-size:clamp(2.6rem,5.5vw,4.6rem)}
+  h2 em,h1 em{font-style:italic;color:var(--clay)}
+  .btn{
+    display:inline-flex;align-items:center;gap:.7rem;
+    padding:1rem 1.6rem;border-radius:999px;
+    font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+    transition:transform .5s var(--ease), background .4s, color .4s, box-shadow .5s;
+    cursor:pointer;border:0;
+  }
+  .btn-solid{background:var(--olive);color:var(--sand)}
+  .btn-solid:hover{background:var(--clay);transform:translateY(-2px);box-shadow:0 18px 40px -18px rgba(142,74,49,.7)}
+  .btn-ghost{border:1px solid rgba(35,31,26,.25);color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--sand)}
+  .btn .arrow{transition:transform .5s var(--ease)}
+  .btn:hover .arrow{transform:translateX(4px)}
+
+  /* ---------- NAV ---------- */
+  .nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    transition:background .5s, backdrop-filter .5s, padding .5s, box-shadow .5s;
+    padding:1.4rem 0;
+  }
+  .nav.scrolled{background:rgba(243,235,224,.78);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px);padding:.8rem 0;box-shadow:0 1px 0 rgba(35,31,26,.07)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+  .logo{display:flex;align-items:center;gap:.7rem;font-family:var(--serif);font-size:1.7rem;font-weight:400;letter-spacing:.02em}
+  .logo-mark{width:34px;height:34px}
+  .logo small{display:block;font-family:var(--sans);font-size:.58rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-top:-2px}
+  .nav-links{display:flex;gap:2.2rem;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+  .nav-links a{position:relative;padding:.3rem 0}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--clay);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+  .nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+  .nav .btn{padding:.75rem 1.25rem;font-size:.72rem}
+  .burger{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer;position:relative}
+  .burger span{position:absolute;left:8px;right:8px;height:1.5px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
+  .burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:20px}.burger span:nth-child(3){top:26px}
+  .menu-open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .menu-open .burger span:nth-child(2){opacity:0}
+  .menu-open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  .mobile-menu{
+    position:fixed;inset:0;z-index:40;background:var(--olive);color:var(--sand);
+    display:flex;flex-direction:column;justify-content:center;padding:0 8vw;gap:1.2rem;
+    clip-path:circle(0% at calc(100% - 40px) 40px);transition:clip-path .8s var(--ease);
+  }
+  .menu-open .mobile-menu{clip-path:circle(150% at calc(100% - 40px) 40px)}
+  .mobile-menu a{font-family:var(--serif);font-size:3rem;font-weight:300}
+  .mobile-menu a em{color:var(--blush)}
+  .menu-open .nav .logo,.menu-open .burger span{color:var(--sand)}
+  .menu-open .burger span{background:var(--sand)}
+  .menu-open .nav{background:transparent;backdrop-filter:none;box-shadow:none}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:8rem 0 5rem;overflow:hidden}
+  .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}
+  .blob.b1{width:520px;height:520px;background:var(--blush);top:-120px;right:-80px;animation:drift 18s ease-in-out infinite}
+  .blob.b2{width:420px;height:420px;background:#D9C6A6;bottom:-140px;left:-120px;animation:drift 22s ease-in-out infinite reverse}
+  .blob.b3{width:300px;height:300px;background:var(--sage);top:40%;left:45%;opacity:.25;animation:drift 26s ease-in-out infinite}
+  @keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,-30px) scale(1.08)}}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:4rem;align-items:center}
+  .hero h1{font-size:clamp(3.4rem,8.4vw,8rem);margin:1.6rem 0 1.8rem}
+  .hero h1 .line{display:block;overflow:hidden}
+  .hero h1 .line span{display:inline-block;transform:translateY(110%);animation:rise 1.3s var(--ease) forwards}
+  .hero h1 .line:nth-child(2) span{animation-delay:.12s}
+  .hero h1 .line:nth-child(3) span{animation-delay:.24s}
+  @keyframes rise{to{transform:none}}
+  .hero p.lead{font-size:1.08rem;color:var(--muted);max-width:30rem;margin-bottom:2.4rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+  .open-pill{
+    display:inline-flex;align-items:center;gap:.6rem;margin-top:2.6rem;
+    font-size:.78rem;letter-spacing:.06em;color:var(--muted);
+    background:rgba(251,247,241,.6);border:1px solid rgba(35,31,26,.08);padding:.55rem 1rem;border-radius:999px;backdrop-filter:blur(6px)
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:#9AA08A;position:relative}
+  .dot.on{background:#5E8C4E}
+  .dot.on::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid #5E8C4E;animation:ping 2s ease-out infinite}
+  @keyframes ping{from{transform:scale(.6);opacity:1}to{transform:scale(1.8);opacity:0}}
+
+  .hero-art{position:relative;aspect-ratio:3/4;max-width:460px;justify-self:end;width:100%}
+  .arch{
+    position:absolute;inset:0;border-radius:999px 999px var(--radius) var(--radius);overflow:hidden;
+    background:linear-gradient(180deg,#D9A88E 0%,#C27C5C 45%,#8E4A31 100%);
+    box-shadow:0 60px 120px -50px rgba(142,74,49,.65);
+    opacity:0;transform:translateY(40px);animation:fadeUp 1.6s .3s var(--ease) forwards;
+  }
+  @keyframes fadeUp{to{opacity:1;transform:none}}
+  .arch svg{position:absolute;inset:0;width:100%;height:100%}
+  .steam path{fill:none;stroke:rgba(251,247,241,.75);stroke-width:2;stroke-linecap:round;stroke-dasharray:6 260;animation:steam 6s linear infinite}
+  .steam path:nth-child(2){animation-delay:-2s;stroke:rgba(251,247,241,.55)}
+  .steam path:nth-child(3){animation-delay:-4s;stroke:rgba(251,247,241,.45)}
+  .steam path:nth-child(4){animation-delay:-1s;stroke:rgba(251,247,241,.35)}
+  .steam path:nth-child(5){animation-delay:-3s;stroke:rgba(251,247,241,.5)}
+  @keyframes steam{from{stroke-dashoffset:0;stroke-dasharray:120 400}to{stroke-dashoffset:-520;stroke-dasharray:120 400}}
+  .sun{animation:breathe 7s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+  @keyframes breathe{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.06);opacity:1}}
+  .badge{
+    position:absolute;left:-46px;bottom:70px;width:132px;height:132px;border-radius:50%;
+    background:var(--linen);display:grid;place-items:center;box-shadow:0 20px 50px -20px rgba(35,31,26,.35);
+    opacity:0;animation:fadeUp 1.4s .9s var(--ease) forwards;
+  }
+  .badge svg{width:118px;height:118px;animation:spin 24s linear infinite}
+  .badge .c{position:absolute;font-family:var(--serif);font-size:2rem;color:var(--clay)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .scroll-cue{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.6rem;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+  .scroll-cue i{width:1px;height:46px;background:linear-gradient(var(--muted),transparent);animation:cue 2.4s ease-in-out infinite;transform-origin:top}
+  @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+  /* ---------- MARQUEE ---------- */
+  .marquee{background:var(--olive);color:var(--sand);padding:1.4rem 0;overflow:hidden;white-space:nowrap}
+  .marquee-track{display:inline-flex;gap:3rem;animation:marq 38s linear infinite;font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.4rem);font-style:italic;font-weight:300}
+  .marquee-track span{display:inline-flex;align-items:center;gap:3rem}
+  .marquee-track span::after{content:"✦";font-style:normal;font-size:.9rem;color:var(--blush)}
+  @keyframes marq{to{transform:translateX(-50%)}}
+
+  /* ---------- SECTIONS ---------- */
+  section{position:relative}
+  .pad{padding:clamp(5rem,11vw,9rem) 0}
+  .intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem;align-items:start}
+  .intro-big{font-family:var(--serif);font-size:clamp(1.8rem,3.2vw,2.8rem);font-weight:300;line-height:1.25}
+  .intro-big em{color:var(--clay)}
+  .intro-copy p{color:var(--muted);margin-bottom:1.2rem;max-width:34rem}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;border-top:1px solid rgba(35,31,26,.12);padding-top:2rem}
+  .stats b{display:block;font-family:var(--serif);font-weight:300;font-size:2.8rem;line-height:1;color:var(--ink)}
+  .stats span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+  /* services */
+  .services{background:var(--linen)}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:4rem;flex-wrap:wrap}
+  .sec-head p{max-width:26rem;color:var(--muted)}
+  .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+  .svc{
+    position:relative;border-radius:var(--radius);overflow:hidden;background:var(--sand);
+    display:flex;flex-direction:column;transition:transform .8s var(--ease), box-shadow .8s var(--ease);
+  }
+  .svc:hover{transform:translateY(-8px);box-shadow:0 50px 80px -50px rgba(35,31,26,.45)}
+  .svc-visual{position:relative;aspect-ratio:16/11;overflow:hidden}
+  .svc-visual svg{width:100%;height:100%;transition:transform 1.4s var(--ease)}
+  .svc:hover .svc-visual svg{transform:scale(1.05)}
+  .svc-tag{position:absolute;top:1.2rem;left:1.2rem;background:rgba(251,247,241,.85);backdrop-filter:blur(8px);padding:.45rem .9rem;border-radius:999px;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+  .svc-num{position:absolute;top:1rem;right:1.4rem;font-family:var(--serif);font-size:4rem;font-weight:300;color:rgba(251,247,241,.85);line-height:1}
+  .svc-body{padding:2.2rem 2.2rem 2.4rem;display:flex;flex-direction:column;flex:1}
+  .svc h3{font-size:clamp(2rem,3vw,2.8rem);margin-bottom:.9rem}
+  .svc h3 em{font-style:italic;color:var(--clay)}
+  .svc p{color:var(--muted);margin-bottom:1.4rem}
+  .svc ul{list-style:none;display:grid;gap:.55rem;margin-bottom:2rem}
+  .svc li{display:flex;gap:.8rem;align-items:baseline;font-size:.95rem}
+  .svc li::before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--clay);transform:translateY(-2px)}
+  .price{display:flex;align-items:baseline;gap:.4rem;margin-bottom:1.6rem}
+  .price b{font-family:var(--serif);font-weight:300;font-size:3.2rem;line-height:1}
+  .price span{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .svc.dark .price span{color:rgba(243,235,224,.6)}
+  .svc-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;border-top:1px solid rgba(35,31,26,.1);padding-top:1.4rem}
+  .svc-hours{font-size:.82rem;color:var(--muted)}
+  .svc-hours b{display:block;color:var(--ink);font-weight:600;font-size:.95rem}
+  .svc.dark{background:var(--olive);color:var(--sand)}
+  .svc.dark p,.svc.dark .svc-hours{color:rgba(243,235,224,.7)}
+  .svc.dark .svc-hours b{color:var(--sand)}
+  .svc.dark h3 em{color:var(--blush)}
+  .svc.dark li::before{background:var(--blush)}
+  .svc.dark .svc-foot{border-color:rgba(243,235,224,.15)}
+  .svc.dark .btn-solid{background:var(--sand);color:var(--olive)}
+  .svc.dark .btn-solid:hover{background:var(--blush)}
+
+  /* ritual */
+  .ritual{background:var(--olive);color:var(--sand);overflow:hidden}
+  .ritual .eyebrow{color:var(--blush)}
+  .ritual h2 em{color:var(--blush)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:4.5rem;border-top:1px solid rgba(243,235,224,.18)}
+  .step{padding:2.4rem 2rem 0 0;position:relative}
+  .step + .step{padding-left:2rem;border-left:1px solid rgba(243,235,224,.18)}
+  .step .n{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--blush)}
+  .step h4{font-family:var(--serif);font-weight:300;font-size:1.9rem;margin:.8rem 0 .7rem;line-height:1.1}
+  .step p{color:rgba(243,235,224,.65);font-size:.94rem}
+  .ritual-ring{position:absolute;right:-180px;top:-180px;width:560px;height:560px;border-radius:50%;border:1px solid rgba(243,235,224,.1)}
+  .ritual-ring::before,.ritual-ring::after{content:"";position:absolute;inset:60px;border-radius:50%;border:1px solid rgba(243,235,224,.08)}
+  .ritual-ring::after{inset:130px}
+
+  /* quote */
+  .quote{text-align:center}
+  .quote blockquote{font-family:var(--serif);font-weight:300;font-size:clamp(2rem,4.4vw,3.8rem);line-height:1.15;max-width:58rem;margin:2rem auto}
+  .quote blockquote em{color:var(--clay)}
+  .quote cite{font-style:normal;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+  .lotus{width:60px;margin:0 auto;color:var(--clay)}
+
+  /* hours + visit */
+  .visit{background:var(--sand-2)}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
+  .card{background:var(--linen);border-radius:var(--radius);padding:clamp(2rem,4vw,3.2rem)}
+  .card h3{font-size:2.4rem;margin-bottom:1.6rem}
+  .hours-block + .hours-block{margin-top:2.2rem}
+  .hours-block h5{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--clay);margin-bottom:.9rem;display:flex;justify-content:space-between;align-items:center}
+  .status{font-size:.68rem;letter-spacing:.1em;padding:.3rem .7rem;border-radius:999px;background:rgba(35,31,26,.06);color:var(--muted);display:inline-flex;gap:.45rem;align-items:center;text-transform:uppercase}
+  .status.on{background:rgba(94,140,78,.12);color:#4A7440}
+  .week{display:grid;grid-template-columns:repeat(7,1fr);gap:.4rem}
+  .day{text-align:center;padding:.8rem .2rem;border-radius:14px;background:var(--sand);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);transition:.3s}
+  .day b{display:block;font-family:var(--serif);text-transform:none;letter-spacing:0;font-size:1.05rem;font-weight:500;color:var(--ink);margin-top:.15rem}
+  .day.off{opacity:.38}
+  .day.off b{font-size:.85rem}
+  .day.today{outline:1.5px solid var(--clay);outline-offset:-1.5px;background:#F6E7DD}
+  .contact-list{display:grid;gap:1.4rem;margin-top:2.2rem}
+  .contact-list a,.contact-list div{display:flex;gap:1rem;align-items:flex-start}
+  .ci{flex:0 0 44px;height:44px;border-radius:50%;background:var(--sand);display:grid;place-items:center;color:var(--clay);transition:.4s}
+  .contact-list a:hover .ci{background:var(--clay);color:var(--sand)}
+  .ci svg{width:18px;height:18px}
+  .contact-list small{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .contact-list strong{font-weight:500;font-size:1.05rem}
+  .map{border-radius:var(--radius);overflow:hidden;min-height:440px;position:relative;background:var(--sand)}
+  .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.85) sepia(.25) contrast(.95) brightness(1.03)}
+  .map-label{position:absolute;left:1.2rem;bottom:1.2rem;right:1.2rem;background:rgba(251,247,241,.92);backdrop-filter:blur(10px);border-radius:20px;padding:1.1rem 1.3rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+  .map-label strong{font-family:var(--serif);font-size:1.4rem;font-weight:400}
+  .map-label span{font-size:.82rem;color:var(--muted);display:block}
+
+  /* faq */
+  .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:5rem}
+  details{border-bottom:1px solid rgba(35,31,26,.14);padding:1.6rem 0}
+  details:first-child{border-top:1px solid rgba(35,31,26,.14)}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:var(--serif);font-size:1.55rem;font-weight:400}
+  summary::-webkit-details-marker{display:none}
+  summary .pm{flex:0 0 34px;height:34px;border-radius:50%;border:1px solid rgba(35,31,26,.2);position:relative;transition:.4s var(--ease)}
+  summary .pm::before,summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1px;background:var(--ink);transform:translate(-50%,-50%);transition:.4s var(--ease)}
+  summary .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+  details[open] summary .pm{background:var(--clay);border-color:var(--clay)}
+  details[open] summary .pm::before,details[open] summary .pm::after{background:var(--sand)}
+  details[open] summary .pm::after{transform:translate(-50%,-50%) rotate(0)}
+  details p{color:var(--muted);padding-top:1rem;max-width:40rem}
+
+  /* cta */
+  .cta{padding:0 0 clamp(4rem,8vw,6rem)}
+  .cta-box{
+    position:relative;border-radius:calc(var(--radius) + 8px);overflow:hidden;
+    background:radial-gradient(120% 140% at 85% 0%,#D49A7E 0%,var(--clay) 35%,var(--clay-deep) 100%);
+    color:var(--linen);padding:clamp(3rem,7vw,6rem);text-align:center;
+  }
+  .cta-box h2{font-size:clamp(2.8rem,6.5vw,5.6rem);margin:1.2rem 0 1.4rem}
+  .cta-box h2 em{color:var(--sand)}
+  .cta-box .eyebrow{color:var(--sand)}
+  .cta-box p{max-width:32rem;margin:0 auto 2.4rem;color:rgba(251,247,241,.82)}
+  .cta-box .btn-solid{background:var(--linen);color:var(--clay-deep)}
+  .cta-box .btn-solid:hover{background:var(--olive);color:var(--sand)}
+  .cta-box .btn-ghost{border-color:rgba(251,247,241,.45);color:var(--linen)}
+  .cta-box .btn-ghost:hover{background:var(--linen);color:var(--clay-deep)}
+  .cta-box .ctas{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
+  .cta-steam{position:absolute;inset:0;opacity:.35;pointer-events:none}
+
+  /* footer */
+  footer{background:var(--olive);color:rgba(243,235,224,.7);padding:4.5rem 0 2rem;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3.5rem;border-bottom:1px solid rgba(243,235,224,.14)}
+  footer .logo{color:var(--sand)}
+  footer .logo small{color:rgba(243,235,224,.55)}
+  footer h6{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--blush);margin-bottom:1.1rem;font-weight:600}
+  footer li{list-style:none;margin-bottom:.5rem}
+  footer a:hover{color:var(--sand)}
+  .foot-giant{font-family:var(--serif);font-weight:300;font-size:clamp(4rem,17vw,15rem);line-height:.85;color:rgba(243,235,224,.07);text-align:center;margin-top:2.5rem;letter-spacing:-.02em;user-select:none}
+  .foot-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;margin-top:1.5rem}
+
+  /* floating whatsapp */
+  .fab{
+    position:fixed;right:1.4rem;bottom:1.4rem;z-index:60;width:58px;height:58px;border-radius:50%;
+    background:var(--olive);color:var(--sand);display:grid;place-items:center;
+    box-shadow:0 18px 40px -14px rgba(35,31,26,.6);transition:transform .5s var(--ease), background .3s;
+    transform:scale(0);
+  }
+  .fab.show{transform:scale(1)}
+  .fab:hover{background:var(--clay);transform:scale(1.08)}
+  .fab svg{width:26px;height:26px}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(40px);transition:opacity 1.2s var(--ease), transform 1.2s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+    .hero h1 .line span{transform:none}
+    .arch,.badge{opacity:1;transform:none}
+  }
+
+  /* responsive */
+  @media (max-width:1000px){
+    .nav-links,.nav .btn{display:none}
+    .burger{display:block}
+    .hero-grid,.intro-grid,.visit-grid,.faq-grid{grid-template-columns:1fr;gap:3rem}
+    .hero-art{justify-self:center;max-width:380px}
+    .badge{left:-20px}
+    .svc-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .step:nth-child(3){padding-left:0;border-left:0}
+    .step{padding-bottom:2.4rem}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .steps{grid-template-columns:1fr}
+    .step + .step{padding-left:0;border-left:0;border-top:1px solid rgba(243,235,224,.18)}
+    .week{gap:.25rem}
+    .day{padding:.6rem 0;font-size:.6rem;border-radius:10px}
+    .day b{font-size:.82rem}
+    .stats b{font-size:2.1rem}
+    .foot-grid{grid-template-columns:1fr}
+    .scroll-cue{display:none}
+    .svc-body{padding:1.8rem 1.5rem 2rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Sânziana home">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="none" stroke="#B5694A" stroke-width="1.5"/>
+        <path d="M32 12c7 9 11 16 11 22a11 11 0 0 1-22 0c0-6 4-13 11-22z" fill="#B5694A"/>
+        <path d="M32 30c3 4 4 7 4 9a4 4 0 0 1-8 0c0-2 1-5 4-9z" fill="#F3EBE0"/>
+      </svg>
+      <span>Sânziana<small>Wellness · Barcelona</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#services">Rituals</a>
+      <a href="#journey">The Journey</a>
+      <a href="#visit">Visit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-solid" href="https://wa.me/40727208103?text=Hi%20S%C3%A2nziana!%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Book now <span class="arrow">→</span></a>
+    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#services"><em>Rituals</em></a>
+  <a href="#journey">The Journey</a>
+  <a href="#visit">Visit</a>
+  <a href="#faq">FAQ</a>
+  <a href="https://wa.me/40727208103" target="_blank" rel="noopener" style="font-size:1rem;letter-spacing:.2em;text-transform:uppercase;font-family:var(--sans);margin-top:2rem;color:var(--blush)">Book on WhatsApp →</a>
+</div>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Gothic Quarter · Barcelona</span>
+      <h1>
+        <span class="line"><span>Return to</span></span>
+        <span class="line"><span><em>your body,</em></span></span>
+        <span class="line"><span>gently.</span></span>
+      </h1>
+      <p class="lead">A small sanctuary for feminine wellbeing. Herbal yoni steam rituals and therapeutic massage, steps away from the bustle of the old town.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-solid" href="https://wa.me/40727208103?text=Hi%20S%C3%A2nziana!%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Reserve your ritual <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#services">Explore rituals</a>
+      </div>
+      <div class="open-pill"><span class="dot" id="heroDot"></span><span id="heroStatus">Checking today's hours…</span></div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="arch">
+        <svg viewBox="0 0 400 540" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="sunG" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#FBE9D8"/>
+              <stop offset="1" stop-color="#F0C9AE"/>
+            </radialGradient>
+            <linearGradient id="hillA" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#7A3F2A"/><stop offset="1" stop-color="#5A2D1E"/>
+            </linearGradient>
+            <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F3EBE0"/><stop offset="1" stop-color="#D9C6B2"/>
+            </linearGradient>
+          </defs>
+          <circle class="sun" cx="200" cy="210" r="92" fill="url(#sunG)"/>
+          <g class="steam">
+            <path d="M170 430 C 140 380, 200 350, 170 300 S 150 220, 180 170"/>
+            <path d="M200 430 C 230 380, 170 340, 205 290 S 230 210, 195 150"/>
+            <path d="M230 430 C 260 390, 210 350, 240 300 S 260 230, 225 180"/>
+            <path d="M185 430 C 160 370, 215 330, 185 270 S 175 200, 205 140"/>
+            <path d="M215 430 C 245 370, 190 320, 220 260 S 240 200, 210 160"/>
+          </g>
+          <path d="M0 470 Q 100 420 200 455 T 400 440 V 540 H 0 Z" fill="url(#hillA)" opacity=".9"/>
+          <!-- steam bowl -->
+          <ellipse cx="200" cy="432" rx="78" ry="12" fill="#5A2D1E" opacity=".4"/>
+          <path d="M122 428 Q 200 520 278 428 Z" fill="url(#bowl)"/>
+          <ellipse cx="200" cy="428" rx="78" ry="10" fill="#E8DCCB"/>
+          <!-- herbs -->
+          <g fill="#7E8A6A" opacity=".95">
+            <ellipse cx="178" cy="426" rx="10" ry="3.5" transform="rotate(-20 178 426)"/>
+            <ellipse cx="206" cy="424" rx="11" ry="3.5" transform="rotate(15 206 424)"/>
+            <ellipse cx="226" cy="428" rx="8" ry="3" transform="rotate(-10 226 428)"/>
+          </g>
+          <g fill="#E7C3B0"><circle cx="192" cy="428" r="3.2"/><circle cx="218" cy="425" r="2.6"/><circle cx="168" cy="429" r="2.4"/></g>
+          <!-- botanical sprig -->
+          <g stroke="#F3EBE0" stroke-width="1.4" fill="none" opacity=".55">
+            <path d="M48 540 C 60 440, 50 380, 80 300"/>
+            <path d="M62 420 q -26 -8 -30 -30 q 22 4 30 30z" fill="#F3EBE0" fill-opacity=".25"/>
+            <path d="M66 380 q 24 -10 26 -34 q -22 6 -26 34z" fill="#F3EBE0" fill-opacity=".25"/>
+            <path d="M72 340 q -22 -12 -22 -34 q 20 8 22 34z" fill="#F3EBE0" fill-opacity=".25"/>
+          </g>
+        </svg>
+      </div>
+      <div class="badge">
+        <svg viewBox="0 0 120 120">
+          <defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text font-family="Manrope" font-size="9.4" letter-spacing="3.4" fill="#2E3529" font-weight="600">
+            <textPath href="#circ">YONI STEAM · MASSAGE · THERAPY · </textPath>
+          </text>
+        </svg>
+        <span class="c">✦</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue">Scroll<i></i></div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Yoni steam</span><span>Therapeutic massage</span><span>Herbal rituals</span><span>Slow down</span><span>Breathe</span><span>Feminine wellness</span>
+    <span>Yoni steam</span><span>Therapeutic massage</span><span>Herbal rituals</span><span>Slow down</span><span>Breathe</span><span>Feminine wellness</span>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section class="pad" id="about">
+  <div class="wrap intro-grid">
+    <div class="reveal">
+      <span class="eyebrow">Our philosophy</span>
+      <p class="intro-big" style="margin-top:1.6rem">An ancient practice of <em>warmth, herbs and stillness</em>, made for the way we live now.</p>
+    </div>
+    <div class="intro-copy reveal d1">
+      <p>Sânziana is named after the midsummer fairies of Romanian folklore — keepers of wild herbs, women's wisdom and the healing magic of flowers. That spirit lives in every session we offer.</p>
+      <p>Here, time slows. You are welcomed with tea, held in a warm and private space, and guided through rituals that reconnect you with your body: herbal yoni steaming for womb care and deep relaxation, and therapeutic massage to release what the week has stored in your muscles.</p>
+      <p>No rush. No judgement. Just care.</p>
+      <div class="stats">
+        <div><b>100%</b><span>Natural herbs</span></div>
+        <div><b>1:1</b><span>Private sessions</span></div>
+        <div><b>€60</b><span>Per hour</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services pad" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal">
+        <span class="eyebrow">Rituals</span>
+        <h2 style="margin-top:1.2rem">Two paths to <em>deep rest</em></h2>
+      </div>
+      <p class="reveal d1">Each session is private and tailored to you. Not sure where to begin? Send us a message and we'll help you choose.</p>
+    </div>
+
+    <div class="svc-grid">
+      <!-- Yoni Steam -->
+      <article class="svc reveal">
+        <div class="svc-visual">
+          <svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="ys" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9BFA8"/><stop offset="1" stop-color="#B5694A"/></linearGradient>
+            </defs>
+            <rect width="640" height="440" fill="url(#ys)"/>
+            <circle cx="470" cy="140" r="120" fill="#F6DCCB" opacity=".55"/>
+            <g fill="none" stroke="#FBF7F1" stroke-width="2" stroke-linecap="round" opacity=".7">
+              <path d="M290 330 C 260 270, 330 240, 300 180 S 280 110, 310 60"/>
+              <path d="M330 330 C 360 270, 300 230, 335 170 S 360 100, 330 40"/>
+              <path d="M370 330 C 340 280, 390 240, 365 190 S 350 120, 380 80"/>
+            </g>
+            <path d="M220 330 Q 330 440 440 330 Z" fill="#FBF7F1"/>
+            <ellipse cx="330" cy="330" rx="110" ry="14" fill="#EADFCF"/>
+            <g fill="#6E7A5C"><ellipse cx="300" cy="327" rx="16" ry="5" transform="rotate(-18 300 327)"/><ellipse cx="345" cy="325" rx="17" ry="5" transform="rotate(14 345 325)"/><ellipse cx="380" cy="330" rx="12" ry="4"/></g>
+            <g fill="#C9786A"><circle cx="322" cy="329" r="5"/><circle cx="364" cy="326" r="4"/><circle cx="282" cy="331" r="3.5"/></g>
+            <g stroke="#FBF7F1" stroke-width="1.5" fill="#FBF7F1" fill-opacity=".18" opacity=".7">
+              <path d="M70 440 C 90 340, 80 280, 120 200"/>
+              <path d="M95 330 q -34 -10 -38 -40 q 30 6 38 40z"/><path d="M102 280 q 32 -14 34 -46 q -30 8 -34 46z"/>
+            </g>
+          </svg>
+          <span class="svc-tag">Daily · 10:00 – 20:00</span>
+          <span class="svc-num">01</span>
+        </div>
+        <div class="svc-body">
+          <h3>Yoni <em>Steam</em></h3>
+          <p>A gentle, centuries-old ritual: you sit, fully clothed in a warm robe, above a bowl of steaming organic herbs. The warmth and plant essences soothe, relax and help you reconnect with your cycle and your centre.</p>
+          <ul>
+            <li>Custom herbal blend chosen for your needs</li>
+            <li>Supports menstrual comfort &amp; post-cycle care</li>
+            <li>Deeply calming for body and nervous system</li>
+            <li>Private, warm and cosy steaming seat</li>
+          </ul>
+          <div class="price"><b>€60</b><span>/ 60 min session</span></div>
+          <div class="svc-foot">
+            <div class="svc-hours"><b>Every day</b>10:00 – 20:00</div>
+            <a class="btn btn-solid" href="https://wa.me/40727208103?text=Hi!%20I%27d%20like%20to%20book%20a%20Yoni%20Steam%20session." target="_blank" rel="noopener">Book steam <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Massage -->
+      <article class="svc dark reveal d1">
+        <div class="svc-visual">
+          <svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="ms" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5C6650"/><stop offset="1" stop-color="#2E3529"/></linearGradient>
+            </defs>
+            <rect width="640" height="440" fill="url(#ms)"/>
+            <circle cx="160" cy="120" r="140" fill="#A7AE94" opacity=".18"/>
+            <!-- stones -->
+            <ellipse cx="330" cy="352" rx="150" ry="20" fill="#1F241B" opacity=".45"/>
+            <ellipse cx="330" cy="318" rx="130" ry="40" fill="#3B4234"/>
+            <ellipse cx="330" cy="310" rx="130" ry="40" fill="#4A5241"/>
+            <ellipse cx="330" cy="256" rx="98" ry="32" fill="#59614E"/>
+            <ellipse cx="330" cy="248" rx="98" ry="32" fill="#6C7560"/>
+            <ellipse cx="330" cy="204" rx="68" ry="24" fill="#7F8873"/>
+            <ellipse cx="330" cy="198" rx="68" ry="24" fill="#959E87"/>
+            <ellipse cx="330" cy="164" rx="40" ry="15" fill="#B0B7A1"/>
+            <ellipse cx="330" cy="160" rx="40" ry="15" fill="#C8CDB9"/>
+            <!-- petals -->
+            <g fill="#E7C3B0">
+              <ellipse cx="470" cy="340" rx="14" ry="6" transform="rotate(30 470 340)"/>
+              <ellipse cx="500" cy="356" rx="11" ry="5" transform="rotate(-20 500 356)"/>
+              <ellipse cx="190" cy="350" rx="12" ry="5" transform="rotate(-35 190 350)"/>
+            </g>
+            <!-- oil drops -->
+            <g fill="#F3EBE0" opacity=".6">
+              <path d="M520 160 c 8 12 12 18 12 24 a12 12 0 0 1 -24 0 c0 -6 4 -12 12 -24z"/>
+              <path d="M556 210 c 5 7 7 11 7 14 a7 7 0 0 1 -14 0 c0 -3 2 -7 7 -14z"/>
+            </g>
+          </svg>
+          <span class="svc-tag">Sat &amp; Sun · 10:00 – 18:00</span>
+          <span class="svc-num">02</span>
+        </div>
+        <div class="svc-body">
+          <h3>Therapeutic <em>Wellness Massage</em> &amp; Therapy</h3>
+          <p>Intuitive, therapeutic bodywork that combines techniques to melt tension, ease pain and restore flow. Every session begins with a short conversation, so the pressure and focus are shaped around you.</p>
+          <ul>
+            <li>Deep relaxation &amp; stress release</li>
+            <li>Targeted work on back, neck &amp; shoulders</li>
+            <li>Warm natural oils, calm music, soft light</li>
+            <li>Holistic approach — body, breath &amp; mind</li>
+          </ul>
+          <div class="price"><b>€60</b><span>/ 60 min session</span></div>
+          <div class="svc-foot">
+            <div class="svc-hours"><b>Weekends only</b>Saturday &amp; Sunday, 10:00 – 18:00</div>
+            <a class="btn btn-solid" href="https://wa.me/40727208103?text=Hi!%20I%27d%20like%20to%20book%20a%20Therapeutic%20Massage%20this%20weekend." target="_blank" rel="noopener">Book massage <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= JOURNEY ================= -->
+<section class="ritual pad" id="journey">
+  <div class="ritual-ring"></div>
+  <div class="wrap" style="position:relative">
+    <span class="eyebrow reveal">The journey</span>
+    <h2 class="reveal d1" style="margin-top:1.2rem;max-width:44rem">What to expect <em>from arrival</em> to afterglow</h2>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="n">i.</span>
+        <h4>Arrive &amp; unwind</h4>
+        <p>A warm welcome, herbal tea and a quiet moment to leave the city behind you.</p>
+      </div>
+      <div class="step reveal d1">
+        <span class="n">ii.</span>
+        <h4>A short consultation</h4>
+        <p>We talk about how you feel, your cycle or areas of tension, so your session fits you.</p>
+      </div>
+      <div class="step reveal d2">
+        <span class="n">iii.</span>
+        <h4>Your ritual</h4>
+        <p>Steam, massage — or both. A private, unhurried space devoted entirely to you.</p>
+      </div>
+      <div class="step reveal d3">
+        <span class="n">iv.</span>
+        <h4>Rest &amp; integrate</h4>
+        <p>Time to rest, hydrate and take gentle aftercare tips home with you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUOTE ================= -->
+<section class="quote pad">
+  <div class="wrap reveal">
+    <svg class="lotus" viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+      <path d="M32 38 C 24 28, 24 14, 32 2 C 40 14, 40 28, 32 38z"/>
+      <path d="M32 38 C 22 34, 12 26, 10 12 C 22 14, 30 24, 32 38z"/>
+      <path d="M32 38 C 42 34, 52 26, 54 12 C 42 14, 34 24, 32 38z"/>
+      <path d="M32 38 C 20 38, 6 34, 1 26 C 14 24, 26 30, 32 38z"/>
+      <path d="M32 38 C 44 38, 58 34, 63 26 C 50 24, 38 30, 32 38z"/>
+    </svg>
+    <blockquote>“Caring for yourself is not indulgence — it is <em>coming home</em> to the body that carries you.”</blockquote>
+    <cite>— The Sânziana way</cite>
+  </div>
+</section>
+
+<!-- ================= VISIT ================= -->
+<section class="visit pad" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal">
+        <span class="eyebrow">Hours &amp; location</span>
+        <h2 style="margin-top:1.2rem">Come <em>visit</em> us</h2>
+      </div>
+      <p class="reveal d1">Tucked into the Gothic Quarter, right next to Milk Bar &amp; Bistro. Sessions are by appointment — message us to reserve your time.</p>
+    </div>
+
+    <div class="visit-grid">
+      <div class="card reveal">
+        <h3>Opening hours</h3>
+
+        <div class="hours-block">
+          <h5>Yoni Steam <span class="status" id="stSteam"><span class="dot"></span>—</span></h5>
+          <div class="week" id="weekSteam"></div>
+        </div>
+
+        <div class="hours-block">
+          <h5>Therapeutic Massage <span class="status" id="stMassage"><span class="dot"></span>—</span></h5>
+          <div class="week" id="weekMassage"></div>
+        </div>
+
+        <div class="contact-list">
+          <a href="tel:+40727208103">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+            <span><small>Call</small><strong>+40 727 208 103</strong></span>
+          </a>
+          <a href="https://wa.me/40727208103" target="_blank" rel="noopener">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg></span>
+            <span><small>WhatsApp</small><strong>Message to book</strong></span>
+          </a>
+          <div>
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+            <span><small>Find us</small><strong>Next to Milk Bar &amp; Bistro<br/>Gothic Quarter, Barcelona</strong></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="map reveal d1">
+        <iframe title="Map — Sânziana, next to Milk Bar & Bistro, Barcelona" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Milk%20Bar%20%26%20Bistro%2C%20Carrer%20d%27en%20Gign%C3%A0s%2021%2C%20Barcelona&z=17&output=embed"></iframe>
+        <div class="map-label">
+          <div><strong>Sânziana Wellness</strong><span>Next to Milk Bar &amp; Bistro · Barcelona</span></div>
+          <a class="btn btn-solid" style="padding:.75rem 1.2rem;font-size:.7rem" href="https://www.google.com/maps/search/?api=1&query=Milk%20Bar%20%26%20Bistro%20Barcelona" target="_blank" rel="noopener">Directions <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="pad" id="faq">
+  <div class="wrap faq-grid">
+    <div class="reveal">
+      <span class="eyebrow">Good to know</span>
+      <h2 style="margin-top:1.2rem">Questions, <em>gently</em> answered</h2>
+    </div>
+    <div class="reveal d1">
+      <details open>
+        <summary>What exactly is a yoni steam?<span class="pm"></span></summary>
+        <p>Yoni steaming (also called vaginal or V-steam) is a traditional practice in which you sit above a bowl of warm, herb-infused steam. It's used for relaxation, comfort around the menstrual cycle and as a nurturing ritual of self-care. You stay covered with a robe the entire time.</p>
+      </details>
+      <details>
+        <summary>Is there anything I should prepare?<span class="pm"></span></summary>
+        <p>Come as you are. Wear something comfortable, drink some water beforehand and avoid booking a yoni steam while you're menstruating. We'll take care of everything else.</p>
+      </details>
+      <details>
+        <summary>Who should not steam?<span class="pm"></span></summary>
+        <p>Yoni steam isn't recommended during pregnancy, menstruation, with an IUD (please ask us first), or with active infections. If you have any medical condition, please consult your doctor — and always let us know before your session.</p>
+      </details>
+      <details>
+        <summary>When can I book a massage?<span class="pm"></span></summary>
+        <p>Therapeutic massage is available on Saturdays and Sundays, 10:00 – 18:00. Yoni steam sessions are available every day, 10:00 – 20:00.</p>
+      </details>
+      <details>
+        <summary>How much does a session cost?<span class="pm"></span></summary>
+        <p>Both Yoni Steam and Therapeutic Massage are €60 per hour.</p>
+      </details>
+      <details>
+        <summary>How do I book?<span class="pm"></span></summary>
+        <p>The easiest way is a WhatsApp message or a call to <a href="tel:+40727208103" style="color:var(--clay)">+40 727 208 103</a>. Tell us which ritual you'd like and your preferred time — we'll confirm right away.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta">
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <svg class="cta-steam" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true">
+        <g class="steam" fill="none">
+          <path d="M200 520 C 150 400, 260 330, 210 230 S 170 80, 230 -20"/>
+          <path d="M600 520 C 650 420, 540 330, 610 220 S 660 80, 590 -20"/>
+          <path d="M1000 520 C 950 400, 1060 330, 1010 230 S 970 80, 1030 -20"/>
+          <path d="M400 520 C 430 420, 360 330, 420 220 S 440 80, 400 -20"/>
+          <path d="M820 520 C 780 400, 870 330, 820 230 S 800 80, 840 -20"/>
+        </g>
+      </svg>
+      <div style="position:relative">
+        <span class="eyebrow">Your time is now</span>
+        <h2>Give yourself <em>this hour.</em></h2>
+        <p>Message us on WhatsApp, choose your ritual and we'll prepare everything for your arrival.</p>
+        <div class="ctas">
+          <a class="btn btn-solid" href="https://wa.me/40727208103?text=Hi%20S%C3%A2nziana!%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Book on WhatsApp <span class="arrow">→</span></a>
+          <a class="btn btn-ghost" href="tel:+40727208103">Call +40 727 208 103</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="none" stroke="#E7C3B0" stroke-width="1.5"/>
+            <path d="M32 12c7 9 11 16 11 22a11 11 0 0 1-22 0c0-6 4-13 11-22z" fill="#E7C3B0"/>
+            <path d="M32 30c3 4 4 7 4 9a4 4 0 0 1-8 0c0-2 1-5 4-9z" fill="#2E3529"/>
+          </svg>
+          <span>Sânziana<small>Wellness · Barcelona</small></span>
+        </a>
+        <p style="margin-top:1.4rem;max-width:20rem">Yoni steam rituals &amp; therapeutic wellness massage in the heart of Barcelona.</p>
+      </div>
+      <div>
+        <h6>Rituals</h6>
+        <ul><li><a href="#services">Yoni Steam</a></li><li><a href="#services">Therapeutic Massage</a></li><li><a href="#journey">The Journey</a></li></ul>
+      </div>
+      <div>
+        <h6>Hours</h6>
+        <ul><li>Yoni Steam — daily<br/>10:00 – 20:00</li><li style="margin-top:.8rem">Massage — Sat &amp; Sun<br/>10:00 – 18:00</li><li style="margin-top:.8rem">€60 / hour</li></ul>
+      </div>
+      <div>
+        <h6>Contact</h6>
+        <ul><li><a href="tel:+40727208103">+40 727 208 103</a></li><li><a href="https://wa.me/40727208103" target="_blank" rel="noopener">WhatsApp</a></li><li>Next to Milk Bar &amp; Bistro,<br/>Barcelona</li></ul>
+      </div>
+    </div>
+    <div class="foot-giant">Sânziana</div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Sânziana Wellness · Barcelona</span>
+      <span>Made with warmth ✦</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/40727208103?text=Hi%20S%C3%A2nziana!%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener" aria-label="Book on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+(() => {
+  // Nav + FAB on scroll
+  const nav = document.getElementById('nav'), fab = document.getElementById('fab');
+  const onScroll = () => {
+    const y = window.scrollY;
+    nav.classList.toggle('scrolled', y > 40);
+    fab.classList.toggle('show', y > window.innerHeight * .7);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  burger.addEventListener('click', () => document.body.classList.toggle('menu-open'));
+  document.querySelectorAll('#mobileMenu a').forEach(a => a.addEventListener('click', () => document.body.classList.remove('menu-open')));
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Hours (Barcelona time)
+  const SCHEDULE = {
+    steam:   {days:[0,1,2,3,4,5,6], open:10, close:20},
+    massage: {days:[0,6],           open:10, close:18}
+  };
+  const madrid = () => {
+    const p = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    const get = t => p.find(x => x.type === t).value;
+    const wd = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[get('weekday')];
+    return {day:wd, h:(+get('hour')) % 24 + (+get('minute'))/60};
+  };
+  const now = madrid();
+  const isOpen = s => s.days.includes(now.day) && now.h >= s.open && now.h < s.close;
+  const pad = n => String(n).padStart(2,'0') + ':00';
+
+  const order = [1,2,3,4,5,6,0], names = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const buildWeek = (id, s) => {
+    document.getElementById(id).innerHTML = order.map(d => {
+      const on = s.days.includes(d);
+      return `<div class="day ${on?'':'off'} ${d===now.day?'today':''}">${names[d]}<b>${on ? s.open+'–'+s.close : 'Closed'}</b></div>`;
+    }).join('');
+  };
+  buildWeek('weekSteam', SCHEDULE.steam);
+  buildWeek('weekMassage', SCHEDULE.massage);
+
+  const setStatus = (id, s) => {
+    const el = document.getElementById(id), open = isOpen(s);
+    el.classList.toggle('on', open);
+    el.innerHTML = `<span class="dot ${open?'on':''}"></span>${open ? 'Open now' : 'Closed now'}`;
+  };
+  setStatus('stSteam', SCHEDULE.steam);
+  setStatus('stMassage', SCHEDULE.massage);
+
+  // Hero status line
+  const hd = document.getElementById('heroDot'), hs = document.getElementById('heroStatus');
+  if (isOpen(SCHEDULE.steam)) {
+    hd.classList.add('on');
+    hs.textContent = isOpen(SCHEDULE.massage)
+      ? `Open now · steam & massage until ${pad(SCHEDULE.massage.close)}`
+      : `Open now · yoni steam until ${pad(SCHEDULE.steam.close)}`;
+  } else {
+    hs.textContent = now.h < SCHEDULE.steam.open ? `Opens today at ${pad(SCHEDULE.steam.open)}` : `Closed now · opens tomorrow at ${pad(SCHEDULE.steam.open)}`;
+  }
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
