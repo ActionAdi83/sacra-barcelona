@@ -196,7 +196,7 @@ STRINGS = [
     ("The easiest way is a WhatsApp message or a call to ", "Lo más fácil es enviarnos un WhatsApp o llamar al ", "El més fàcil és enviar-nos un WhatsApp o trucar al "),
     (". Tell us which ritual you'd like and your preferred time — we'll confirm right away.",
      ". Dinos qué ritual te apetece y a qué hora prefieres venir — te confirmamos enseguida.",
-     ". Digues-nos quin ritual vols i a quina hora prefereixes venir — t'ho confirmem de seguida."),
+     ". Explica'ns quin ritual vols i a quina hora prefereixes venir — t'ho confirmem de seguida."),
     # --- cta
     ("Your time is now", "Tu momento es ahora", "El teu moment és ara"),
     ("Give yourself <em>this hour.</em>", "Regálate <em>esta hora.</em>", "Regala't <em>aquesta hora.</em>"),
