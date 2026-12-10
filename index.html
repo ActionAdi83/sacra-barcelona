@@ -3,9 +3,30 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Sacra Barcelona — Yoni Steam & Therapeutic Massage</title>
-<meta name="description" content="Sacra Barcelona — ancient practices that nurture the body, awaken the heart and honour the feminine essence. Yoni steam rituals and therapeutic wellness massage in Barcelona's Gothic Quarter, next to Milk Bar & Bistro. Book by WhatsApp: +40 727 208 103." />
+<title>Yoni Steam &amp; Massage in Barcelona | Sacra Barcelona · Gothic Quarter</title>
+<meta name="description" content="Yoni steam (herbal V-steam) and therapeutic wellness massage in Barcelona's Gothic Quarter, next to Milk Bar &amp; Bistro. Private sessions, €60/hour. Book on WhatsApp." />
 <meta name="theme-color" content="#F3EBE0" />
+<!--SEO-->
+<link rel="canonical" href="https://actionadi83.github.io/sacra-barcelona/" />
+<link rel="alternate" hreflang="en" href="https://actionadi83.github.io/sacra-barcelona/" />
+<link rel="alternate" hreflang="es" href="https://actionadi83.github.io/sacra-barcelona/es/" />
+<link rel="alternate" hreflang="ca" href="https://actionadi83.github.io/sacra-barcelona/ca/" />
+<link rel="alternate" hreflang="x-default" href="https://actionadi83.github.io/sacra-barcelona/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Sacra Barcelona" />
+<meta property="og:title" content="Yoni Steam &amp; Massage in Barcelona | Sacra Barcelona · Gothic Quarter" />
+<meta property="og:description" content="Yoni steam (herbal V-steam) and therapeutic wellness massage in Barcelona's Gothic Quarter, next to Milk Bar &amp; Bistro. Private sessions, €60/hour. Book on WhatsApp." />
+<meta property="og:url" content="https://actionadi83.github.io/sacra-barcelona/" />
+<meta property="og:image" content="https://actionadi83.github.io/sacra-barcelona/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="en_GB" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://actionadi83.github.io/sacra-barcelona/og.png" />
+<meta name="geo.region" content="ES-CT" />
+<meta name="geo.placename" content="Barcelona" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DaySpa", "@id": "https://actionadi83.github.io/sacra-barcelona/#business", "name": "Sacra Barcelona", "url": "https://actionadi83.github.io/sacra-barcelona/", "image": "https://actionadi83.github.io/sacra-barcelona/og.png", "description": "Yoni steam (herbal V-steam) and therapeutic wellness massage in Barcelona's Gothic Quarter, next to Milk Bar & Bistro. Private sessions, €60/hour. Book on WhatsApp.", "telephone": "+40727208103", "priceRange": "€60", "currenciesAccepted": "EUR", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalonia", "addressCountry": "ES"}, "areaServed": {"@type": "City", "name": "Barcelona"}, "sameAs": ["https://www.instagram.com/sacrabarcelona/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "20:00"}], "makesOffer": [{"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Yoni Steam", "description": "Herbal yoni steam ritual for relaxation, menstrual comfort and feminine self-care. Private 60-minute session."}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Therapeutic Wellness Massage", "description": "Therapeutic wellness massage tailored to you: deep relaxation, stress release and targeted work on back, neck and shoulders.", "hoursAvailable": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:00", "closes": "18:00"}}}]}</script>
+<!--/SEO-->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -85,6 +106,14 @@
   .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--clay);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
   .nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
   .nav .btn{padding:.75rem 1.25rem;font-size:.72rem}
+  .nav-right{display:flex;align-items:center;gap:1.2rem}
+  .lang{display:flex;gap:.15rem;font-size:.68rem;letter-spacing:.14em;font-weight:600;text-transform:uppercase}
+  .lang a{padding:.4rem .55rem;border-radius:999px;opacity:.5;transition:opacity .3s,background .3s}
+  .lang a:hover{opacity:1}
+  .lang a.on{opacity:1;background:rgba(35,31,26,.08)}
+  .mobile-menu .lang{margin-top:1.5rem;font-size:.85rem}
+  .mobile-menu .lang a{font-family:var(--sans);font-size:.85rem;color:var(--sand)}
+  .mobile-menu .lang a.on{background:rgba(243,235,224,.14)}
   .burger{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer;position:relative}
   .burger span{position:absolute;left:8px;right:8px;height:1.5px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
   .burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:20px}.burger span:nth-child(3){top:26px}
@@ -332,6 +361,8 @@
   /* responsive */
   @media (max-width:1000px){
     .nav-links,.nav .btn{display:none}
+    .nav-right{margin-left:auto}
+    .menu-open .nav-right{visibility:hidden}
     .burger{display:block}
     .hero-grid,.intro-grid,.visit-grid,.faq-grid{grid-template-columns:1fr;gap:3rem}
     .hero-art{justify-self:center;max-width:380px}
@@ -375,7 +406,10 @@
       <a href="#visit">Visit</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-solid" href="https://wa.me/40727208103?text=Hi%20Sacra!%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Book now <span class="arrow">→</span></a>
+    <div class="nav-right">
+      <!--LANG--><div class="lang"><a href="./" hreflang="en" lang="en" class="on" aria-current="page">EN</a><a href="es/" hreflang="es" lang="es">ES</a><a href="ca/" hreflang="ca" lang="ca">CA</a></div><!--/LANG-->
+      <a class="btn btn-solid" href="https://wa.me/40727208103?text=Hi%20Sacra!%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Book now <span class="arrow">→</span></a>
+    </div>
     <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -388,6 +422,7 @@
   <a href="#faq">FAQ</a>
   <a href="https://wa.me/40727208103" target="_blank" rel="noopener" style="font-size:1rem;letter-spacing:.2em;text-transform:uppercase;font-family:var(--sans);margin-top:2rem;color:var(--blush)">Book on WhatsApp →</a>
   <a href="https://www.instagram.com/sacrabarcelona/" target="_blank" rel="noopener" style="font-size:1rem;letter-spacing:.2em;text-transform:uppercase;font-family:var(--sans);color:var(--blush)">Instagram @sacrabarcelona →</a>
+  <!--LANG--><div class="lang"><a href="./" hreflang="en" lang="en" class="on" aria-current="page">EN</a><a href="es/" hreflang="es" lang="es">ES</a><a href="ca/" hreflang="ca" lang="ca">CA</a></div><!--/LANG-->
 </div>
 
 <main id="top">
@@ -397,7 +432,7 @@
   <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Gothic Quarter · Barcelona</span>
+      <span class="eyebrow">Yoni Steam &amp; Massage · Barcelona</span>
       <h1>
         <span class="line"><span>Return to</span></span>
         <span class="line"><span><em>your body,</em></span></span>
@@ -835,6 +870,7 @@
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
   // Hours (Barcelona time)
+  const T = {days:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],closed:'Closed',openNow:'Open now',closedNow:'Closed now',both:'Open now · steam & massage until ',steam:'Open now · yoni steam until ',opensToday:'Opens today at ',opensTomorrow:'Closed now · opens tomorrow at '};
   const SCHEDULE = {
     steam:   {days:[0,1,2,3,4,5,6], open:10, close:20},
     massage: {days:[0,6],           open:10, close:18}
@@ -849,11 +885,11 @@
   const isOpen = s => s.days.includes(now.day) && now.h >= s.open && now.h < s.close;
   const pad = n => String(n).padStart(2,'0') + ':00';
 
-  const order = [1,2,3,4,5,6,0], names = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const order = [1,2,3,4,5,6,0], names = T.days;
   const buildWeek = (id, s) => {
     document.getElementById(id).innerHTML = order.map(d => {
       const on = s.days.includes(d);
-      return `<div class="day ${on?'':'off'} ${d===now.day?'today':''}">${names[d]}<b>${on ? s.open+'–'+s.close : 'Closed'}</b></div>`;
+      return `<div class="day ${on?'':'off'} ${d===now.day?'today':''}">${names[d]}<b>${on ? s.open+'–'+s.close : T.closed}</b></div>`;
     }).join('');
   };
   buildWeek('weekSteam', SCHEDULE.steam);
@@ -862,7 +898,7 @@
   const setStatus = (id, s) => {
     const el = document.getElementById(id), open = isOpen(s);
     el.classList.toggle('on', open);
-    el.innerHTML = `<span class="dot ${open?'on':''}"></span>${open ? 'Open now' : 'Closed now'}`;
+    el.innerHTML = `<span class="dot ${open?'on':''}"></span>${open ? T.openNow : T.closedNow}`;
   };
   setStatus('stSteam', SCHEDULE.steam);
   setStatus('stMassage', SCHEDULE.massage);
@@ -872,10 +908,10 @@
   if (isOpen(SCHEDULE.steam)) {
     hd.classList.add('on');
     hs.textContent = isOpen(SCHEDULE.massage)
-      ? `Open now · steam & massage until ${pad(SCHEDULE.massage.close)}`
-      : `Open now · yoni steam until ${pad(SCHEDULE.steam.close)}`;
+      ? T.both + pad(SCHEDULE.massage.close)
+      : T.steam + pad(SCHEDULE.steam.close);
   } else {
-    hs.textContent = now.h < SCHEDULE.steam.open ? `Opens today at ${pad(SCHEDULE.steam.open)}` : `Closed now · opens tomorrow at ${pad(SCHEDULE.steam.open)}`;
+    hs.textContent = now.h < SCHEDULE.steam.open ? T.opensToday + pad(SCHEDULE.steam.open) : T.opensTomorrow + pad(SCHEDULE.steam.open);
   }
 
   document.getElementById('yr').textContent = new Date().getFullYear();
